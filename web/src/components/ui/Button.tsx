@@ -26,9 +26,14 @@ export function Button({
   variant = "primary",
   className = "",
 }: ButtonProps) {
+  const isExternal = /^https?:\/\//.test(href);
+
   return (
     <Link
       href={href}
+      {...(isExternal
+        ? { target: "_blank", rel: "noopener noreferrer" }
+        : {})}
       className={`inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium tracking-wide transition-all duration-200 ${variants[variant]} ${className}`}
     >
       {children}

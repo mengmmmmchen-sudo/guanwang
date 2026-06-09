@@ -23,7 +23,7 @@
       "cta": {
         "id": "nav.cta",
         "label": "预约演示",
-        "href": "#contact",
+        "href": "https://dev-yurimaster.tasow.com",
         "variant": "primary",
         "figmaLayerPath": "Nav/CTA-Primary"
       }
@@ -59,7 +59,7 @@
         {
           "id": "hero.cta.primary",
           "label": "预约演示",
-          "href": "#contact",
+          "href": "https://dev-yurimaster.tasow.com",
           "variant": "primary",
           "figmaLayerPath": "Section/Hero/CTA-Primary"
         },
@@ -464,7 +464,7 @@
             "组织 AI 化数字化体检与 SOP 梳理咨询",
             "Token 按实际消耗计价，产品免费"
           ],
-          "cta": { "label": "从组织体检开始", "href": "#contact" }
+          "cta": { "label": "从组织体检开始", "href": "https://dev-yurimaster.tasow.com" }
         },
         {
           "id": "cooperation.s2",
@@ -532,7 +532,7 @@
       "cta": {
         "id": "footerCta.cta",
         "label": "预约演示",
-        "href": "#contact",
+        "href": "https://dev-yurimaster.tasow.com",
         "variant": "primary",
         "figmaLayerPath": "Section/Footer-CTA/CTA-Primary"
       }
