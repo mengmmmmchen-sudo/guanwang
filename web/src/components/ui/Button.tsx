@@ -34,17 +34,24 @@ export function Button({
       {...(isExternal
         ? { target: "_blank", rel: "noopener noreferrer" }
         : {})}
-      className={`inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium tracking-wide transition-all duration-200 ${variants[variant]} ${className}`}
+      className={`group inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium tracking-wide transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] ${variants[variant]} ${className}`}
     >
       {children}
-      <ArrowIcon />
+      <ArrowIcon className="transition-transform duration-200 group-hover:translate-x-0.5" />
     </Link>
   );
 }
 
-function ArrowIcon() {
+function ArrowIcon({ className = "" }: { className?: string }) {
   return (
-    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden>
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 14 14"
+      fill="none"
+      aria-hidden
+      className={className}
+    >
       <path
         d="M1 7h12M8 3l4 4-4 4"
         stroke="currentColor"

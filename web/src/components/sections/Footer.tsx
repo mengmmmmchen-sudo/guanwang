@@ -6,7 +6,7 @@ const { footer } = sections;
 
 export function Footer() {
   return (
-    <footer className="border-t border-yuri-border bg-yuri-tan/40 pb-10 pt-16">
+    <footer className="border-t border-yuri-border bg-yuri-surface-muted pb-10 pt-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-[1.1fr_2fr_1fr]">
           <div>

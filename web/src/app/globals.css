@@ -81,3 +81,256 @@ body {
   background: rgba(184, 146, 90, 0.22);
   color: var(--yuri-text);
 }
+
+/* —— 滚动显现 —— */
+.reveal {
+  opacity: 0;
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-up {
+  transform: translateY(36px);
+}
+
+.reveal-left {
+  transform: translateX(-48px);
+}
+
+.reveal-right {
+  transform: translateX(48px);
+}
+
+.reveal-scale {
+  transform: scale(0.9);
+}
+
+.reveal-blur {
+  transform: translateY(20px);
+  filter: blur(10px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* —— Hero 入场 —— */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-enter {
+  animation: hero-fade-up 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-enter-1 { animation-delay: 0.05s; }
+.hero-enter-2 { animation-delay: 0.15s; }
+.hero-enter-3 { animation-delay: 0.28s; }
+.hero-enter-4 { animation-delay: 0.4s; }
+.hero-enter-5 { animation-delay: 0.52s; }
+
+/* —— Hero 视觉浮动 + 视差 —— */
+@keyframes hero-visual-float {
+  0%,
+  100% {
+    transform: translate3d(var(--hero-parallax-x, 0px), var(--hero-parallax-y, 0px), 0)
+      scale(1);
+  }
+  50% {
+    transform: translate3d(
+        var(--hero-parallax-x, 0px),
+        calc(var(--hero-parallax-y, 0px) - 10px),
+        0
+      )
+      scale(1.015);
+  }
+}
+
+.hero-visual-drift {
+  animation: hero-visual-float 9s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* —— 卡片交互 —— */
+.interactive-card {
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+}
+
+.interactive-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(184, 146, 90, 0.35);
+  box-shadow: var(--yuri-shadow-md);
+}
+
+.interactive-card-glow {
+  position: relative;
+  overflow: hidden;
+}
+
+.interactive-card-glow::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    transparent 40%,
+    rgba(184, 146, 90, 0.45) 50%,
+    transparent 60%
+  );
+  background-size: 200% 200%;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.interactive-card-glow:hover::before {
+  opacity: 1;
+  animation: card-shimmer 1.2s ease forwards;
+}
+
+@keyframes card-shimmer {
+  from {
+    background-position: 100% 100%;
+  }
+  to {
+    background-position: 0% 0%;
+  }
+}
+
+/* —— 环境光斑 —— */
+@keyframes ambient-drift-a {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(30px, -20px) scale(1.08);
+  }
+}
+
+@keyframes ambient-drift-b {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-25px, 15px) scale(1.05);
+  }
+}
+
+.ambient-orb-a {
+  animation: ambient-drift-a 14s ease-in-out infinite;
+}
+
+.ambient-orb-b {
+  animation: ambient-drift-b 18s ease-in-out infinite;
+}
+
+/* —— Footer CTA 流光 —— */
+.footer-cta-shimmer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgba(184, 146, 90, 0.12) 50%,
+    transparent 60%
+  );
+  background-size: 200% 100%;
+  animation: footer-shimmer 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes footer-shimmer {
+  0%,
+  100% {
+    background-position: 200% 0;
+  }
+  50% {
+    background-position: -200% 0;
+  }
+}
+
+.tilt-card:hover {
+  z-index: 2;
+}
+
+.tilt-card .interactive-card:hover {
+  transform: none;
+}
+
+/* —— 导航链接下划线 —— */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 1px;
+  background: var(--yuri-accent);
+  transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* —— 工作流步骤卡片 —— */
+.workflow-step-card:hover {
+  border-color: rgba(184, 146, 90, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+
+  .hero-enter,
+  .hero-visual-drift,
+  .ambient-orb-a,
+  .ambient-orb-b,
+  .footer-cta-shimmer::before {
+    animation: none;
+  }
+
+  .interactive-card:hover,
+  .tilt-card {
+    transform: none !important;
+  }
+
+  .interactive-card-glow::before {
+    display: none;
+  }
+}

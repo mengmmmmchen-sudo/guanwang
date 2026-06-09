@@ -6,15 +6,36 @@ import { globalCopy } from "@/lib/copy";
 import { Logo } from "@/components/ui/Logo";
 import { Button } from "@/components/ui/Button";
 
+const SECTION_IDS = ["products", "how-it-works", "trust", "contact", "what-is-yuri"];
+
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
+  const [activeSection, setActiveSection] = useState<string | null>(null);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40);
+
+      const offset = window.innerHeight * 0.35;
+      let current: string | null = null;
+      for (const id of SECTION_IDS) {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= offset) {
+          current = id;
+        }
+      }
+      setActiveSection(current);
+    };
+
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  const isActive = (href: string) => {
+    const id = href.replace("#", "");
+    return id && activeSection === id;
+  };
 
   return (
     <header
@@ -32,7 +53,11 @@ export function Nav() {
             <li key={item.id}>
               <Link
                 href={item.href}
-                className="text-[13px] tracking-wide text-yuri-text-on-deep-muted transition-colors hover:text-yuri-accent"
+                className={`nav-link text-[13px] tracking-wide transition-colors ${
+                  isActive(item.href)
+                    ? "text-yuri-accent"
+                    : "text-yuri-text-on-deep-muted hover:text-yuri-accent"
+                }`}
               >
                 {item.label}
               </Link>
