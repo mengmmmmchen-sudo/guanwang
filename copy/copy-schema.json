@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yuri.ai/schemas/copy-schema.json",
+  "title": "Yuri Website Copy Schema",
+  "description": "Schema for segmented homepage copy used by Figma and frontend",
+  "type": "object",
+  "required": ["_meta", "sections"],
+  "properties": {
+    "_meta": {
+      "type": "object",
+      "required": ["version", "locale", "page"],
+      "properties": {
+        "version": { "type": "string" },
+        "locale": { "type": "string", "pattern": "^[a-z]{2}-[A-Z]{2}$" },
+        "page": { "type": "string" },
+        "source": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date" },
+        "brand": { "type": "string" }
+      }
+    },
+    "global": { "type": "object" },
+    "sections": { "type": "object" },
+    "pages": { "type": "object" },
+    "wording": { "type": "object" }
+  },
+  "definitions": {
+    "textBlock": {
+      "type": "object",
+      "required": ["id", "plain"],
+      "properties": {
+        "id": { "type": "string" },
+        "figmaLayerPath": { "type": "string" },
+        "plain": { "type": "string" },
+        "lines": { "type": "array", "items": { "type": "string" } },
+        "segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["text"],
+            "properties": {
+              "text": { "type": "string" },
+              "emphasis": { "type": "boolean", "default": false }
+            }
+          }
+        }
+      }
+    },
+    "cta": {
+      "type": "object",
+      "required": ["label", "href"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "href": { "type": "string" },
+        "variant": { "enum": ["primary", "secondary", "ghost", "link"] },
+        "figmaLayerPath": { "type": "string" }
+      }
+    }
+  }
+}

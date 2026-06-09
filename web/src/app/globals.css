@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  /* 表面色 — 禁止 #000 / #FFF */
+  --yuri-deep: #1a1816;
+  --yuri-surface: #f7f4ee;
+  --yuri-surface-elevated: #fdfbf7;
+  --yuri-surface-muted: #ece8e0;
+  --yuri-tan: #e8dfd1;
+
+  /* 暖灰文字系统 */
+  --yuri-text: #2a2724;
+  --yuri-text-secondary: #4a4540;
+  --yuri-text-muted: #8a837a;
+  --yuri-text-subtle: #a9a299;
+  --yuri-text-on-deep: #e8e4dc;
+  --yuri-text-on-deep-muted: #a9a299;
+
+  /* 强调色 Accent */
+  --yuri-accent: #b8925a;
+  --yuri-accent-hover: #a67f4a;
+
+  /* 边框 */
+  --yuri-border: rgba(42, 39, 36, 0.12);
+  --yuri-border-on-deep: rgba(232, 228, 220, 0.14);
+
+  /* 暖色阴影 — 替代 rgba(0,0,0,…) */
+  --yuri-shadow-sm: 0 8px 30px rgba(42, 39, 36, 0.04);
+  --yuri-shadow-md: 0 12px 40px rgba(42, 39, 36, 0.06);
+
+  /* 兼容别名 */
+  --yuri-black: var(--yuri-deep);
+  --yuri-cream: var(--yuri-surface);
+  --yuri-gray: var(--yuri-surface-muted);
+  --yuri-ink: var(--yuri-text);
+  --yuri-muted: var(--yuri-text-muted);
+}
+
+@theme inline {
+  --color-yuri-deep: var(--yuri-deep);
+  --color-yuri-surface: var(--yuri-surface);
+  --color-yuri-surface-elevated: var(--yuri-surface-elevated);
+  --color-yuri-surface-muted: var(--yuri-surface-muted);
+  --color-yuri-tan: var(--yuri-tan);
+  --color-yuri-text: var(--yuri-text);
+  --color-yuri-text-secondary: var(--yuri-text-secondary);
+  --color-yuri-text-muted: var(--yuri-text-muted);
+  --color-yuri-text-subtle: var(--yuri-text-subtle);
+  --color-yuri-text-on-deep: var(--yuri-text-on-deep);
+  --color-yuri-text-on-deep-muted: var(--yuri-text-on-deep-muted);
+  --color-yuri-accent: var(--yuri-accent);
+  --color-yuri-accent-hover: var(--yuri-accent-hover);
+  --color-yuri-border: var(--yuri-border);
+  --color-yuri-border-on-deep: var(--yuri-border-on-deep);
+  /* 兼容 */
+  --color-yuri-black: var(--yuri-deep);
+  --color-yuri-cream: var(--yuri-surface);
+  --color-yuri-gray: var(--yuri-surface-muted);
+  --color-yuri-ink: var(--yuri-text);
+  --color-yuri-muted: var(--yuri-text-muted);
+  --font-serif: var(--font-noto-serif);
+  --font-sans: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--yuri-surface);
+  color: var(--yuri-text-secondary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif {
+  font-family: var(--font-noto-serif), "Noto Serif SC", Georgia, serif;
+}
+
+::selection {
+  background: rgba(184, 146, 90, 0.22);
+  color: var(--yuri-text);
+}

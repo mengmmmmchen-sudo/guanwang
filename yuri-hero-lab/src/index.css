@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #050505;
+  color: #e8e4dc;
+}
+
+/* 第七层：背景 #050505 + 极弱径向渐亮 */
+.signal-field-bg {
+  background-color: #050505;
+  background-image: radial-gradient(
+    circle at 58% 50%,
+    rgba(255, 255, 255, 0.03) 0%,
+    transparent 70%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-carriers {
+    display: none;
+  }
+}

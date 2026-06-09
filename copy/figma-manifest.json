@@ -1,0 +1,835 @@
+{
+  "_meta": {
+    "version": "1.1.0",
+    "totalNodes": 118,
+    "updatedAt": "2026-06-03"
+  },
+  "nodes": [
+    {
+      "key": "nav.products",
+      "figmaLayerPath": "Nav/Item-Products",
+      "plain": "产品能力",
+      "type": "cta",
+      "section": "global"
+    },
+    {
+      "key": "nav.solutions",
+      "figmaLayerPath": "Nav/Item-Solutions",
+      "plain": "解决方案",
+      "type": "cta",
+      "section": "global"
+    },
+    {
+      "key": "nav.cases",
+      "figmaLayerPath": "Nav/Item-Cases",
+      "plain": "客户案例",
+      "type": "cta",
+      "section": "global"
+    },
+    {
+      "key": "nav.technology",
+      "figmaLayerPath": "Nav/Item-Technology",
+      "plain": "Technology",
+      "type": "cta",
+      "section": "global"
+    },
+    {
+      "key": "nav.about",
+      "figmaLayerPath": "Nav/Item-About",
+      "plain": "关于我们",
+      "type": "cta",
+      "section": "global"
+    },
+    {
+      "key": "nav.cta",
+      "figmaLayerPath": "Nav/CTA-Primary",
+      "plain": "预约 Demo",
+      "type": "cta",
+      "section": "global"
+    },
+    {
+      "key": "hero.title.line1",
+      "figmaLayerPath": "Section/Hero/Title-1",
+      "plain": "该知道的，不用开会就能知道。",
+      "type": "heading",
+      "section": "hero"
+    },
+    {
+      "key": "hero.title.line2",
+      "figmaLayerPath": "Section/Hero/Title-2",
+      "plain": "该想清楚的，AI 陪你一起推演。",
+      "type": "heading",
+      "section": "hero"
+    },
+    {
+      "key": "hero.subtitle.line1",
+      "figmaLayerPath": "Section/Hero/Subtitle-1",
+      "plain": "AI 原生组织中枢系统",
+      "type": "heading",
+      "section": "hero"
+    },
+    {
+      "key": "hero.subtitle.line2",
+      "figmaLayerPath": "Section/Hero/Subtitle-2",
+      "plain": "专注企业运行过程的知识加工——采集、解析、注入、编排。",
+      "type": "body",
+      "section": "hero"
+    },
+    {
+      "key": "hero.tag.1",
+      "figmaLayerPath": "Section/Hero/Tag-01",
+      "plain": "Yuri-X · 陪你推演",
+      "type": "tag",
+      "section": "hero"
+    },
+    {
+      "key": "hero.tag.2",
+      "figmaLayerPath": "Section/Hero/Tag-02",
+      "plain": "Yuri-Eye · 主动感知",
+      "type": "tag",
+      "section": "hero"
+    },
+    {
+      "key": "hero.tag.3",
+      "figmaLayerPath": "Section/Hero/Tag-03",
+      "plain": "组织资产 · 持续沉淀",
+      "type": "tag",
+      "section": "hero"
+    },
+    {
+      "key": "hero.cta.primary",
+      "figmaLayerPath": "Section/Hero/CTA-Primary",
+      "plain": "预约 Demo",
+      "type": "cta",
+      "section": "hero"
+    },
+    {
+      "key": "hero.cta.secondary",
+      "figmaLayerPath": "Section/Hero/CTA-Secondary",
+      "plain": "了解产品能力",
+      "type": "cta",
+      "section": "hero"
+    },
+    {
+      "key": "painPoints.heading",
+      "figmaLayerPath": "Section/Pain-Points/Heading",
+      "plain": "不是会开少了，是信息到你手里的时候，已经不对了。",
+      "type": "heading",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.intro",
+      "figmaLayerPath": "Section/Pain-Points/Intro",
+      "plain": "中型垂直公司既有组织摩擦，业务变化又很快。通用 AI 能回答很多问题，但缺企业认知、输出不够稳定、Prompt 和编排随时贬值——你需要的，是一个能沉淀组织资产的中枢，而不是一堆会过期的工具。",
+      "type": "body",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.1.title",
+      "figmaLayerPath": "Section/Pain-Points/Card-01/Title",
+      "plain": "风险和偏差，总是事后才知道",
+      "type": "heading",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.1.body",
+      "figmaLayerPath": "Section/Pain-Points/Card-01/Body",
+      "plain": "信息从一线传到决策层，往往已经过多层过滤。等你看到问题，窗口期往往已经关闭。",
+      "type": "body",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.2.title",
+      "figmaLayerPath": "Section/Pain-Points/Card-02/Title",
+      "plain": "你的意图，在层层传递中失真",
+      "type": "heading",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.2.body",
+      "figmaLayerPath": "Section/Pain-Points/Card-02/Body",
+      "plain": "一句话的方向，经过会议、文档、汇报，精度不断丢失。组织在忙，但不一定在朝同一个方向忙。",
+      "type": "body",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.3.title",
+      "figmaLayerPath": "Section/Pain-Points/Card-03/Title",
+      "plain": "业务逻辑和场景，锁在少数人脑子里",
+      "type": "heading",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.3.body",
+      "figmaLayerPath": "Section/Pain-Points/Card-03/Body",
+      "plain": "关键判断依赖个人经验，人走知识走。新人上手慢，组织无法复制「那个人的脑子」。",
+      "type": "body",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.4.title",
+      "figmaLayerPath": "Section/Pain-Points/Card-04/Title",
+      "plain": "AI 试了很多，组织资产却沉淀不下来",
+      "type": "heading",
+      "section": "painPoints"
+    },
+    {
+      "key": "painPoints.card.4.body",
+      "figmaLayerPath": "Section/Pain-Points/Card-04/Body",
+      "plain": "基于 Prompt 和编排的 AI 能力在迅速贬值。模型一升级，系统就要重做。企业缺的不是「能聊的 AI」，而是可评估、可积累、可传承的 AI 组织资产。",
+      "type": "body",
+      "section": "painPoints"
+    },
+    {
+      "key": "workflow.heading",
+      "figmaLayerPath": "Section/Workflow/Heading",
+      "plain": "Yuri 如何运转",
+      "type": "heading",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.intro",
+      "figmaLayerPath": "Section/Workflow/Intro",
+      "plain": "从 Boss 意志到组织资产，一条闭环——不做任务编排，专注企业运行过程的知识加工（采集、解析、注入、编排）。",
+      "type": "body",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.1.title",
+      "figmaLayerPath": "Section/Workflow/Step-01/Title",
+      "plain": "Boss 表达直觉与意图",
+      "type": "heading",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.1.body",
+      "figmaLayerPath": "Section/Workflow/Step-01/Body",
+      "plain": "在手机端 IM 对话窗口，用一句话、一段语音，说出你的方向。Yuri-X 接入钉钉 Bot，随时随地表达意志。",
+      "type": "body",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.1.tag1",
+      "figmaLayerPath": "Section/Workflow/Step-01/Tag-1",
+      "plain": "语音输入",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.1.tag2",
+      "figmaLayerPath": "Section/Workflow/Step-01/Tag-2",
+      "plain": "IM 交互",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.1.tag3",
+      "figmaLayerPath": "Section/Workflow/Step-01/Tag-3",
+      "plain": "意图表达",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.2.title",
+      "figmaLayerPath": "Section/Workflow/Step-02/Title",
+      "plain": "Yuri-X 注入企业认知，陪你推演",
+      "type": "heading",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.2.body",
+      "figmaLayerPath": "Section/Workflow/Step-02/Body",
+      "plain": "基于已注入的企业 schema 与你的历史偏好，AI 与你人机协同完成发散思考、认知模拟与代理推演——不是通用 ChatGPT，是懂你们公司的思考伙伴。",
+      "type": "body",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.2.tag1",
+      "figmaLayerPath": "Section/Workflow/Step-02/Tag-1",
+      "plain": "发散思考",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.2.tag2",
+      "figmaLayerPath": "Section/Workflow/Step-02/Tag-2",
+      "plain": "认知模拟",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.2.tag3",
+      "figmaLayerPath": "Section/Workflow/Step-02/Tag-3",
+      "plain": "认知蒸馏",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.2.tag4",
+      "figmaLayerPath": "Section/Workflow/Step-02/Tag-4",
+      "plain": "偏好抽象",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.3.title",
+      "figmaLayerPath": "Section/Workflow/Step-03/Title",
+      "plain": "Yuri-Eye 监控风险，主动推送关键信息",
+      "type": "heading",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.3.body",
+      "figmaLayerPath": "Section/Workflow/Step-03/Body",
+      "plain": "不依赖底层主动汇报。根据你的认知模式与偏好，自动集成人、钱、事的高密度信息，在风险发生前创造干预窗口。",
+      "type": "body",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.3.tag1",
+      "figmaLayerPath": "Section/Workflow/Step-03/Tag-1",
+      "plain": "See",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.3.tag2",
+      "figmaLayerPath": "Section/Workflow/Step-03/Tag-2",
+      "plain": "Check",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.3.tag3",
+      "figmaLayerPath": "Section/Workflow/Step-03/Tag-3",
+      "plain": "Solve",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.4.title",
+      "figmaLayerPath": "Section/Workflow/Step-04/Title",
+      "plain": "意图结构化，人机协同推进",
+      "type": "heading",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.4.body",
+      "figmaLayerPath": "Section/Workflow/Step-04/Body",
+      "plain": "系统将 Boss 意志 100% 稳定转化为内部标准任务单，分发至员工工作台。员工与 Agent 在统一上下文中协作——不是任务编排引擎，而是意图 → 知识注入 → 人机协同执行 的闭环。",
+      "type": "body",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.4.tag1",
+      "figmaLayerPath": "Section/Workflow/Step-04/Tag-1",
+      "plain": "标准任务单",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.4.tag2",
+      "figmaLayerPath": "Section/Workflow/Step-04/Tag-2",
+      "plain": "透明协作",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.4.tag3",
+      "figmaLayerPath": "Section/Workflow/Step-04/Tag-3",
+      "plain": "Agent 辅助",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.4.tag4",
+      "figmaLayerPath": "Section/Workflow/Step-04/Tag-4",
+      "plain": "审核修订",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.5.title",
+      "figmaLayerPath": "Section/Workflow/Step-05/Title",
+      "plain": "决策偏好与业务认知，成为永久组织资产",
+      "type": "heading",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.5.body",
+      "figmaLayerPath": "Section/Workflow/Step-05/Body",
+      "plain": "每一次推演、每一次判断、每一次修正，都被评估系统记录。决策偏好数据集持续积累——上下文所有权、企业认知所有权留在你的组织里，模型升级不会推翻这套系统。",
+      "type": "body",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.5.tag1",
+      "figmaLayerPath": "Section/Workflow/Step-05/Tag-1",
+      "plain": "评估集",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.5.tag2",
+      "figmaLayerPath": "Section/Workflow/Step-05/Tag-2",
+      "plain": "决策偏好",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "workflow.step.5.tag3",
+      "figmaLayerPath": "Section/Workflow/Step-05/Tag-3",
+      "plain": "企业数字资产",
+      "type": "tag",
+      "section": "workflow"
+    },
+    {
+      "key": "products.heading",
+      "figmaLayerPath": "Section/Products/Heading",
+      "plain": "四大产品能力",
+      "type": "heading",
+      "section": "products"
+    },
+    {
+      "key": "products.intro",
+      "figmaLayerPath": "Section/Products/Intro",
+      "plain": "为 CEO、Builder 与执行团队分别打造的能力层——从意志表达到资产沉淀，全覆盖。",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-x.name",
+      "figmaLayerPath": "Section/Products/Card-Yuri-X/Name",
+      "plain": "Yuri-X",
+      "type": "heading",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-x.tagline",
+      "figmaLayerPath": "Section/Products/Card-Yuri-X/Tagline",
+      "plain": "思考伙伴",
+      "type": "tag",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-x.positioning",
+      "figmaLayerPath": "Section/Products/Card-Yuri-X/Positioning",
+      "plain": "Boss 的 IM 对话窗口——懂公司、懂你的思考伙伴。",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-x.audience",
+      "figmaLayerPath": "Section/Products/Card-Yuri-X/Audience",
+      "plain": "创始人 / CEO",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-x.cta",
+      "figmaLayerPath": "Section/Products/Card-Yuri-X/CTA",
+      "plain": "了解 Yuri-X",
+      "type": "cta",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-eye.name",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Eye/Name",
+      "plain": "Yuri-Eye",
+      "type": "heading",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-eye.tagline",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Eye/Tagline",
+      "plain": "注意力系统",
+      "type": "tag",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-eye.positioning",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Eye/Positioning",
+      "plain": "Boss 的注意力优化组件——该看的看到，该管的管到。",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-eye.audience",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Eye/Audience",
+      "plain": "创始人 / CEO",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-eye.cta",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Eye/CTA",
+      "plain": "了解 Yuri-Eye",
+      "type": "cta",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-workspace.name",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Workspace/Name",
+      "plain": "Yuri 工作台",
+      "type": "heading",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-workspace.tagline",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Workspace/Tagline",
+      "plain": "员工工作台",
+      "type": "tag",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-workspace.positioning",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Workspace/Positioning",
+      "plain": "员工与 Agent 在统一上下文中协作的执行界面。",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-workspace.audience",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Workspace/Audience",
+      "plain": "员工 / 执行团队",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-workspace.cta",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Workspace/CTA",
+      "plain": "了解 Yuri 工作台",
+      "type": "cta",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-dash.name",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Dash/Name",
+      "plain": "Yuri-Dash",
+      "type": "heading",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-dash.tagline",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Dash/Tagline",
+      "plain": "组织集成后台",
+      "type": "tag",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-dash.positioning",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Dash/Positioning",
+      "plain": "企业 AI 生产资料的管理中枢——知识、技能、模型、质量，一处掌控。",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-dash.audience",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Dash/Audience",
+      "plain": "管理层 / Builder / IT 负责人",
+      "type": "body",
+      "section": "products"
+    },
+    {
+      "key": "products.yuri-dash.cta",
+      "figmaLayerPath": "Section/Products/Card-Yuri-Dash/CTA",
+      "plain": "了解 Yuri-Dash",
+      "type": "cta",
+      "section": "products"
+    },
+    {
+      "key": "solutions.heading",
+      "figmaLayerPath": "Section/Solutions/Heading",
+      "plain": "为组织中的关键角色而设计",
+      "type": "heading",
+      "section": "solutions"
+    },
+    {
+      "key": "solutions.ceo.headline",
+      "figmaLayerPath": "Section/Solutions/Role-CEO/Headline",
+      "plain": "从「管」到「定义」",
+      "type": "heading",
+      "section": "solutions"
+    },
+    {
+      "key": "solutions.ceo.role",
+      "figmaLayerPath": "Section/Solutions/Role-CEO/Role",
+      "plain": "CEO",
+      "type": "tag",
+      "section": "solutions"
+    },
+    {
+      "key": "solutions.builder.headline",
+      "figmaLayerPath": "Section/Solutions/Role-Builder/Headline",
+      "plain": "从「交付带宽」到「问题定义」",
+      "type": "heading",
+      "section": "solutions"
+    },
+    {
+      "key": "solutions.builder.role",
+      "figmaLayerPath": "Section/Solutions/Role-Builder/Role",
+      "plain": "Builder",
+      "type": "tag",
+      "section": "solutions"
+    },
+    {
+      "key": "solutions.execution.headline",
+      "figmaLayerPath": "Section/Solutions/Role-Execution/Headline",
+      "plain": "从「接任务」到「协同 Agent」",
+      "type": "heading",
+      "section": "solutions"
+    },
+    {
+      "key": "solutions.execution.role",
+      "figmaLayerPath": "Section/Solutions/Role-Execution/Role",
+      "plain": "执行团队",
+      "type": "tag",
+      "section": "solutions"
+    },
+    {
+      "key": "differentiation.heading",
+      "figmaLayerPath": "Section/Differentiation/Heading",
+      "plain": "为什么不是飞书、不是 Code Banana、不是又一个 Agent 工具",
+      "type": "heading",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.summary",
+      "figmaLayerPath": "Section/Differentiation/Summary",
+      "plain": "所有人都在做开发者工具和部门效率 SaaS，没有人认真做 AI 组织中枢系统。Yuri 填补的，正是这个空白。",
+      "type": "body",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row1.dimension",
+      "figmaLayerPath": "Section/Differentiation/Row-1/Dimension",
+      "plain": "驱动方式",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row1.others",
+      "figmaLayerPath": "Section/Differentiation/Row-1/Others",
+      "plain": "个体驱动工作效率",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row1.yuri",
+      "figmaLayerPath": "Section/Differentiation/Row-1/Yuri",
+      "plain": "Boss 意志驱动组织动作",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row2.dimension",
+      "figmaLayerPath": "Section/Differentiation/Row-2/Dimension",
+      "plain": "核心能力",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row2.others",
+      "figmaLayerPath": "Section/Differentiation/Row-2/Others",
+      "plain": "补人的弱点、做任务自动化",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row2.yuri",
+      "figmaLayerPath": "Section/Differentiation/Row-2/Yuri",
+      "plain": "Agent + 知识驱动整个组织",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row3.dimension",
+      "figmaLayerPath": "Section/Differentiation/Row-3/Dimension",
+      "plain": "模型升级",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row3.others",
+      "figmaLayerPath": "Section/Differentiation/Row-3/Others",
+      "plain": "编排失效，组织需重新调整",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row3.yuri",
+      "figmaLayerPath": "Section/Differentiation/Row-3/Yuri",
+      "plain": "模型越聪明，组织能力越强",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row4.dimension",
+      "figmaLayerPath": "Section/Differentiation/Row-4/Dimension",
+      "plain": "资产沉淀",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row4.others",
+      "figmaLayerPath": "Section/Differentiation/Row-4/Others",
+      "plain": "Prompt/编排快速贬值",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row4.yuri",
+      "figmaLayerPath": "Section/Differentiation/Row-4/Yuri",
+      "plain": "Skill、知识、决策偏好持续积累",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row5.dimension",
+      "figmaLayerPath": "Section/Differentiation/Row-5/Dimension",
+      "plain": "产品边界",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row5.others",
+      "figmaLayerPath": "Section/Differentiation/Row-5/Others",
+      "plain": "任务编排、工作流",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row5.yuri",
+      "figmaLayerPath": "Section/Differentiation/Row-5/Yuri",
+      "plain": "知识加工（采集、解析、注入、编排）",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row6.dimension",
+      "figmaLayerPath": "Section/Differentiation/Row-6/Dimension",
+      "plain": "上下文",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row6.others",
+      "figmaLayerPath": "Section/Differentiation/Row-6/Others",
+      "plain": "散落在各工具和个人",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "differentiation.row6.yuri",
+      "figmaLayerPath": "Section/Differentiation/Row-6/Yuri",
+      "plain": "上下文所有权回归企业",
+      "type": "table-cell",
+      "section": "differentiation"
+    },
+    {
+      "key": "cooperation.heading",
+      "figmaLayerPath": "Section/Cooperation/Heading",
+      "plain": "合作模式",
+      "type": "heading",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.intro",
+      "figmaLayerPath": "Section/Cooperation/Intro",
+      "plain": "从组织体检到种子场景，用可量化的价值证明，再逐步扩展自动化能力。面向年营收 5～10 亿的垂直领域公司，业务变动强依赖创始人直觉的中型企业。",
+      "type": "body",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s1.title",
+      "figmaLayerPath": "Section/Cooperation/Phase-S1/Title",
+      "plain": "组织 AI 化体检",
+      "type": "heading",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s1.duration",
+      "figmaLayerPath": "Section/Cooperation/Phase-S1/Duration",
+      "plain": "第 1～4 周",
+      "type": "tag",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s1.highlight",
+      "figmaLayerPath": "Section/Cooperation/Phase-S1/Highlight",
+      "plain": "第一次看清：自己模糊的意志，如何变成准确的组织任务流。",
+      "type": "body",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s2.title",
+      "figmaLayerPath": "Section/Cooperation/Phase-S2/Title",
+      "plain": "种子场景落地",
+      "type": "heading",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s2.duration",
+      "figmaLayerPath": "Section/Cooperation/Phase-S2/Duration",
+      "plain": "第 5～8 周",
+      "type": "tag",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s3.title",
+      "figmaLayerPath": "Section/Cooperation/Phase-S3/Title",
+      "plain": "算力与 Skill 生态",
+      "type": "heading",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s3.duration",
+      "figmaLayerPath": "Section/Cooperation/Phase-S3/Duration",
+      "plain": "第 9～12 周",
+      "type": "tag",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s4.title",
+      "figmaLayerPath": "Section/Cooperation/Phase-S4/Title",
+      "plain": "自动化交付与专属模型",
+      "type": "heading",
+      "section": "cooperation"
+    },
+    {
+      "key": "cooperation.s4.duration",
+      "figmaLayerPath": "Section/Cooperation/Phase-S4/Duration",
+      "plain": "第 13 周及以后",
+      "type": "tag",
+      "section": "cooperation"
+    },
+    {
+      "key": "footerCta.title.line1",
+      "figmaLayerPath": "Section/Footer-CTA/Title-1",
+      "plain": "从一次组织 AI 化体检开始",
+      "type": "heading",
+      "section": "footerCta"
+    },
+    {
+      "key": "footerCta.title.line2",
+      "figmaLayerPath": "Section/Footer-CTA/Title-2",
+      "plain": "四周内，看清你的意志如何变成可执行的组织语言。",
+      "type": "heading",
+      "section": "footerCta"
+    },
+    {
+      "key": "footerCta.cta",
+      "figmaLayerPath": "Section/Footer-CTA/CTA-Primary",
+      "plain": "预约 Demo",
+      "type": "cta",
+      "section": "footerCta"
+    },
+    {
+      "key": "footer.copyright",
+      "figmaLayerPath": "Section/Footer/Copyright",
+      "plain": "© 2026 Yuri. All rights reserved.",
+      "type": "body",
+      "section": "footer"
+    }
+  ]
+}

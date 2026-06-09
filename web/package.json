@@ -1,0 +1,32 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3001",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "generate:logo": "node scripts/generate-logo.cjs",
+    "generate:hero-logo": "node scripts/generate-hero-logo.cjs",
+    "generate:signal-logo": "python3 scripts/trace-signal-logo.py",
+    "export:page": "node scripts/export-page.cjs"
+  },
+  "dependencies": {
+    "next": "16.2.7",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.7",
+    "potrace": "^2.1.8",
+    "puppeteer-core": "^24.4.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

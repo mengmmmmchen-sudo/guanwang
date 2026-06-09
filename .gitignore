@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# next.js / vite
+.next/
+out/
+dist/
+dist-ssr/
+
+# env
+.env*
+
+# logs
+*.log
+npm-debug.log*
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
+
+# vercel
+.vercel/
+
+# typescript
+*.tsbuildinfo
