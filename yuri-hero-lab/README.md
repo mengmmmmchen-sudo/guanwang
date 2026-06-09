@@ -4,10 +4,10 @@
 
 ## 打开方式（新窗口，保留官网窗口）
 
-1. 保持当前 `官网` 窗口不动
+1. 保持当前 `guanwang` 窗口不动
 2. **File → New Window**（`Cmd + Shift + N`）
 3. 在新窗口 **File → Open Folder…**
-4. 选择本文件夹：`/Users/songguo77/官网/yuri-hero-lab`
+4. 选择本文件夹：`/Users/songguo77/guanwang/yuri-hero-lab`
 
 ## 开发
 
