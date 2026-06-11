@@ -89,7 +89,7 @@ html:not(.js-enabled) .reveal {
   filter: none;
 }
 
-html.js-enabled .reveal {
+html.js-enabled .reveal:not(.reveal-visible) {
   opacity: 0;
   transition:
     opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
@@ -104,23 +104,23 @@ html.js-enabled .reveal {
     filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-html.js-enabled .reveal-up {
+html.js-enabled .reveal:not(.reveal-visible).reveal-up {
   transform: translateY(36px);
 }
 
-html.js-enabled .reveal-left {
+html.js-enabled .reveal:not(.reveal-visible).reveal-left {
   transform: translateX(-48px);
 }
 
-html.js-enabled .reveal-right {
+html.js-enabled .reveal:not(.reveal-visible).reveal-right {
   transform: translateX(48px);
 }
 
-html.js-enabled .reveal-scale {
+html.js-enabled .reveal:not(.reveal-visible).reveal-scale {
   transform: scale(0.9);
 }
 
-html.js-enabled .reveal-blur {
+html.js-enabled .reveal:not(.reveal-visible).reveal-blur {
   transform: translateY(20px);
   filter: blur(10px);
 }
