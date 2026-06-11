@@ -37,6 +37,11 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" className={`${inter.variable} ${notoSerif.variable} h-full`}>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js-enabled');",
+          }}
+        />
         <link rel="icon" type="image/png" href={faviconDataUrl} />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
       </head>

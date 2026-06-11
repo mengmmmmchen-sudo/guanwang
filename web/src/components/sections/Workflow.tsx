@@ -21,7 +21,6 @@ export function Workflow() {
         </Reveal>
 
         <div className="relative mt-16">
-          {/* 闭环连线：四步始终连通，表示完整流程 */}
           <div
             className="pointer-events-none absolute left-[8%] right-[8%] top-8 hidden h-px lg:block"
             aria-hidden
@@ -30,7 +29,10 @@ export function Workflow() {
             <div className="absolute inset-y-0 left-0 w-full bg-gradient-to-r from-yuri-accent/30 via-yuri-accent/60 to-yuri-accent/30" />
           </div>
 
-          <ol className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+          <ol
+            className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6"
+            onMouseLeave={() => setHoveredIndex(null)}
+          >
             {workflow.steps.map((step, index) => {
               const focused = hoveredIndex === index;
               const dimmed = hoveredIndex !== null && !focused;
@@ -47,9 +49,7 @@ export function Workflow() {
                             : "border-yuri-border/60 bg-yuri-surface-elevated/60"
                       }`}
                       onMouseEnter={() => setHoveredIndex(index)}
-                      onMouseLeave={() => setHoveredIndex(null)}
                       onFocus={() => setHoveredIndex(index)}
-                      onBlur={() => setHoveredIndex(null)}
                       tabIndex={0}
                     >
                       <div

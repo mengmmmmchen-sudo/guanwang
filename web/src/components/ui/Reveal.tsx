@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, type ReactNode } from "react";
+import { useLayoutEffect, useRef, type ReactNode } from "react";
 
 type RevealVariant = "up" | "left" | "right" | "scale" | "blur";
 
@@ -9,6 +9,16 @@ interface RevealProps {
   className?: string;
   delay?: number;
   variant?: RevealVariant;
+}
+
+function isInViewport(el: Element, rootMarginBottom = "5%") {
+  const rect = el.getBoundingClientRect();
+  const margin = (window.innerHeight * parseFloat(rootMarginBottom)) / 100;
+  return rect.top <= window.innerHeight - margin && rect.bottom >= 0;
+}
+
+function showElement(el: HTMLElement) {
+  el.classList.add("reveal-visible");
 }
 
 export function Reveal({
@@ -20,20 +30,31 @@ export function Reveal({
   const ref = useRef<HTMLDivElement>(null);
   const visibleRef = useRef(false);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      el.classList.add("reveal-visible");
+      showElement(el);
+      visibleRef.current = true;
+      return;
+    }
+
+    const reveal = () => {
+      if (visibleRef.current) return;
+      visibleRef.current = true;
+      showElement(el);
+    };
+
+    if (isInViewport(el)) {
+      reveal();
       return;
     }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting && !visibleRef.current) {
-          visibleRef.current = true;
-          el.classList.add("reveal-visible");
+        if (entry.isIntersecting) {
+          reveal();
           observer.disconnect();
         }
       },

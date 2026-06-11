@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { sections } from "@/lib/copy";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FeatureIcon } from "@/components/ui/FeatureIcon";
@@ -9,20 +9,28 @@ import { Reveal } from "@/components/ui/Reveal";
 const { trust } = sections;
 
 export function Trust() {
-  const barRefs = useRef<(HTMLElement | null)[]>([]);
   const [barWidths, setBarWidths] = useState<number[]>(() =>
     trust.pillars.map(() => 0),
   );
+  const observersRef = useRef<(IntersectionObserver | null)[]>([]);
 
-  useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced) {
-      setBarWidths(trust.pillars.map(() => 100));
-      return;
-    }
+  const setBarRef = useCallback((index: number) => {
+    return (el: HTMLElement | null) => {
+      observersRef.current[index]?.disconnect();
+      observersRef.current[index] = null;
 
-    const observers = barRefs.current.map((el, index) => {
-      if (!el) return null;
+      if (!el) return;
+
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        setBarWidths((prev) => {
+          if (prev[index] === 100) return prev;
+          const next = [...prev];
+          next[index] = 100;
+          return next;
+        });
+        return;
+      }
+
       const observer = new IntersectionObserver(
         ([entry]) => {
           if (entry.isIntersecting) {
@@ -33,15 +41,22 @@ export function Trust() {
               return next;
             });
             observer.disconnect();
+            observersRef.current[index] = null;
           }
         },
-        { threshold: 0.5 },
+        { threshold: 0.35 },
       );
-      observer.observe(el);
-      return observer;
-    });
 
-    return () => observers.forEach((o) => o?.disconnect());
+      observer.observe(el);
+      observersRef.current[index] = observer;
+    };
+  }, []);
+
+  useEffect(() => {
+    const observers = observersRef.current;
+    return () => {
+      observers.forEach((observer) => observer?.disconnect());
+    };
   }, []);
 
   return (
@@ -55,9 +70,7 @@ export function Trust() {
           {trust.pillars.map((pillar, index) => (
             <Reveal key={pillar.id} delay={index * 120} variant="up">
               <article
-                ref={(el) => {
-                  barRefs.current[index] = el;
-                }}
+                ref={setBarRef(index)}
                 className="group rounded-2xl border border-yuri-border/80 bg-yuri-surface-elevated p-8 shadow-[var(--yuri-shadow-sm)] transition-all duration-300 hover:border-yuri-accent/35 hover:shadow-[var(--yuri-shadow-md)]"
               >
                 <div className="mb-6 h-px w-full overflow-hidden bg-yuri-border">

@@ -83,7 +83,13 @@ body {
 }
 
 /* —— 滚动显现 —— */
-.reveal {
+html:not(.js-enabled) .reveal {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+html.js-enabled .reveal {
   opacity: 0;
   transition:
     opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
@@ -91,23 +97,30 @@ body {
     filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reveal-up {
+.reveal {
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.js-enabled .reveal-up {
   transform: translateY(36px);
 }
 
-.reveal-left {
+html.js-enabled .reveal-left {
   transform: translateX(-48px);
 }
 
-.reveal-right {
+html.js-enabled .reveal-right {
   transform: translateX(48px);
 }
 
-.reveal-scale {
+html.js-enabled .reveal-scale {
   transform: scale(0.9);
 }
 
-.reveal-blur {
+html.js-enabled .reveal-blur {
   transform: translateY(20px);
   filter: blur(10px);
 }

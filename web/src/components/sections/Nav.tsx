@@ -6,7 +6,14 @@ import { globalCopy } from "@/lib/copy";
 import { Logo } from "@/components/ui/Logo";
 import { Button } from "@/components/ui/Button";
 
-const SECTION_IDS = ["products", "how-it-works", "trust", "contact", "what-is-yuri"];
+/** 与页面从上到下的区块顺序一致，scroll spy 取最后一个进入视口的区块 */
+const SECTION_IDS = [
+  "what-is-yuri",
+  "how-it-works",
+  "products",
+  "trust",
+  "contact",
+];
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
