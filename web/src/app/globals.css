@@ -1,6 +1,13 @@
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource/noto-serif-sc/chinese-simplified-400.css";
+@import "@fontsource/noto-serif-sc/chinese-simplified-600.css";
+@import "@fontsource/noto-serif-sc/chinese-simplified-700.css";
 @import "tailwindcss";
 
 :root {
+  --font-inter: "Inter Variable", "Inter", system-ui, sans-serif;
+  --font-noto-serif: "Noto Serif SC", Georgia, serif;
+
   /* 表面色 — 禁止 #000 / #FFF */
   --yuri-deep: #1a1816;
   --yuri-surface: #f7f4ee;
