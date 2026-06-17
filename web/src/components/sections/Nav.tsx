@@ -15,11 +15,19 @@ const SECTION_IDS = [
   "contact",
 ];
 
-export function Nav() {
-  const [scrolled, setScrolled] = useState(false);
+interface NavProps {
+  /** 首页 Hero 黑底用 dark；二级页用 light */
+  theme?: "dark" | "light";
+}
+
+export function Nav({ theme = "dark" }: NavProps) {
+  const [scrolled, setScrolled] = useState(theme === "light");
   const [activeSection, setActiveSection] = useState<string | null>(null);
+  const isLight = theme === "light";
 
   useEffect(() => {
+    if (isLight) return;
+
     const onScroll = () => {
       setScrolled(window.scrollY > 40);
 
@@ -37,34 +45,43 @@ export function Nav() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  }, [isLight]);
 
   const isActive = (href: string) => {
-    const id = href.replace("#", "");
-    return id && activeSection === id;
+    if (isLight) return false;
+    const id = href.replace(/^\/?#/, "");
+    return Boolean(id && !id.startsWith("/") && activeSection === id);
+  };
+
+  const headerClass = isLight
+    ? "border-b border-yuri-border bg-yuri-surface-elevated/95 backdrop-blur-md"
+    : scrolled
+      ? "border-b border-yuri-border-on-deep bg-yuri-deep/90 backdrop-blur-md"
+      : "bg-transparent";
+
+  const linkClass = (href: string) => {
+    const active = isActive(href);
+    if (isLight) {
+      return active
+        ? "text-yuri-accent"
+        : "text-yuri-text-secondary hover:text-yuri-accent";
+    }
+    return active
+      ? "text-yuri-accent"
+      : "text-yuri-text-on-deep-muted hover:text-yuri-accent";
   };
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "border-b border-yuri-border-on-deep bg-yuri-deep/90 backdrop-blur-md"
-          : "bg-transparent"
-      }`}
-    >
+    <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${headerClass}`}>
       <nav className="mx-auto grid max-w-7xl grid-cols-[1fr_auto_1fr] items-center px-6 py-5 lg:px-10">
-        <Logo variant="on-dark" iconSize={34} />
+        <Logo variant={isLight ? "on-light" : "on-dark"} iconSize={34} />
 
         <ul className="hidden items-center justify-center gap-8 md:flex">
           {globalCopy.nav.items.map((item) => (
             <li key={item.id}>
               <Link
                 href={item.href}
-                className={`nav-link text-[13px] tracking-wide transition-colors ${
-                  isActive(item.href)
-                    ? "text-yuri-accent"
-                    : "text-yuri-text-on-deep-muted hover:text-yuri-accent"
-                }`}
+                className={`nav-link text-[13px] tracking-wide transition-colors ${linkClass(item.href)}`}
               >
                 {item.label}
               </Link>
@@ -75,7 +92,7 @@ export function Nav() {
         <div className="flex justify-end">
           <Button
             href={globalCopy.nav.cta.href}
-            variant="secondary"
+            variant={isLight ? "accent" : "secondary"}
             className="!px-5 !py-2.5 text-xs md:text-sm"
           >
             {globalCopy.nav.cta.label}

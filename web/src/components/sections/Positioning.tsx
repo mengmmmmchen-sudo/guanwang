@@ -20,7 +20,7 @@ export function Positioning() {
           {positioning.pillars.map((pillar, index) => (
             <Reveal key={pillar.id} delay={index * 100} variant="scale">
               <TiltCard>
-                <article className="interactive-card group h-full rounded-2xl border border-yuri-border/80 bg-yuri-surface-elevated p-8 shadow-[var(--yuri-shadow-sm)]">
+                <article className="interactive-card group h-full rounded-2xl border border-yuri-border/80 bg-yuri-surface-elevated p-8 shadow-[var(--yuri-shadow-sm)] transition-all duration-300 hover:border-yuri-accent/35 hover:shadow-[var(--yuri-shadow-md)]">
                   <div className="flex h-11 w-11 items-center justify-center rounded-full border border-yuri-border text-yuri-text transition-all duration-300 group-hover:border-yuri-accent/40">
                     <FeatureIcon
                       name={pillar.icon as "eye" | "target" | "users"}

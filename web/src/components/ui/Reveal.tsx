@@ -8,6 +8,8 @@ interface RevealProps {
   children: ReactNode;
   className?: string;
   delay?: number;
+  /** 在 grid/flex 等高布局中传递 h-full 到内层 */
+  fill?: boolean;
   variant?: RevealVariant;
 }
 
@@ -25,6 +27,7 @@ export function Reveal({
   children,
   className = "",
   delay = 0,
+  fill = false,
   variant = "up",
 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
@@ -65,13 +68,18 @@ export function Reveal({
     return () => observer.disconnect();
   }, []);
 
+  const fillClass = fill ? "h-full min-h-0 flex flex-col" : "";
+
   return (
     <div
       ref={ref}
-      className={`reveal reveal-${variant} ${className}`}
+      className={`reveal reveal-${variant} ${fillClass} ${className}`}
       style={{ transitionDelay: `${delay}ms` }}
     >
-      {children}
+      {/* 动画 transform 只加在内层，避免 Safari 阻断子元素 :hover */}
+      <div className={`reveal-inner ${fill ? "h-full min-h-0 flex flex-1 flex-col" : ""}`}>
+        {children}
+      </div>
     </div>
   );
 }

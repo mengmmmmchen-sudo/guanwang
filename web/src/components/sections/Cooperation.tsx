@@ -1,63 +1,63 @@
 import { sections } from "@/lib/copy";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { RichText } from "@/components/ui/RichText";
-import { Button } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 
 const { cooperation } = sections;
 
-export function Cooperation() {
+interface CooperationProps {
+  showHeading?: boolean;
+}
+
+export function Cooperation({ showHeading = true }: CooperationProps) {
   const mainPhases = cooperation.phases.filter((p) => !p.page);
 
   return (
-    <section id="cooperation" className="bg-yuri-cream py-24 md:py-32 border-t border-yuri-border">
+    <section
+      id={showHeading ? "cooperation" : undefined}
+      className="border-t border-yuri-border bg-yuri-surface-muted py-20 md:py-24"
+    >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <SectionHeading
-          subtitle={
-            <RichText
-              segments={cooperation.intro.segments}
-              plain={cooperation.intro.plain}
-            />
-          }
-        >
-          {cooperation.heading.plain}
-        </SectionHeading>
+        {showHeading && (
+          <Reveal variant="blur">
+            <SectionHeading
+              subtitle={
+                <RichText segments={cooperation.intro.segments} plain={cooperation.intro.plain} />
+              }
+            >
+              {cooperation.heading.plain}
+            </SectionHeading>
+          </Reveal>
+        )}
 
-        <div className="mt-16 relative">
-          <div className="absolute top-8 left-0 right-0 hidden h-px bg-yuri-border lg:block" />
-
-          <div className="grid gap-12 lg:grid-cols-2">
-            {mainPhases.map((phase) => (
-              <article key={phase.id} className="relative">
-                <div className="flex h-16 w-16 items-center justify-center rounded-full border-2 border-yuri-ink bg-yuri-cream font-serif text-xl text-yuri-ink">
+        <div className={`grid gap-8 lg:grid-cols-2 ${showHeading ? "mt-16" : ""}`}>
+          {mainPhases.map((phase, index) => (
+            <Reveal key={phase.id} delay={index * 100} variant="up">
+              <article className="interactive-card group rounded-2xl border border-yuri-border/70 bg-yuri-surface-elevated p-8 transition-all duration-300 hover:-translate-y-1 hover:border-yuri-accent/35 hover:shadow-[var(--yuri-shadow-md)] md:p-10">
+                <div className="flex h-14 w-14 items-center justify-center rounded-full border border-yuri-accent/40 bg-yuri-surface font-serif text-lg text-yuri-accent">
                   {phase.phase}
                 </div>
-                <p className="mt-6 text-xs uppercase tracking-wider text-yuri-muted">
+                <p className="mt-6 text-xs font-medium uppercase tracking-[0.14em] text-yuri-text-muted">
                   {phase.duration}
                 </p>
-                <h3 className="mt-2 font-serif text-2xl text-yuri-ink">{phase.title}</h3>
+                <h3 className="mt-2 font-serif text-2xl text-yuri-text">{phase.title}</h3>
 
                 {phase.highlight && (
-                  <p className="mt-4 text-sm font-medium text-yuri-ink leading-relaxed">
+                  <p className="mt-4 text-sm font-medium leading-relaxed text-yuri-text-secondary">
                     {phase.highlight}
                   </p>
                 )}
 
-                <ul className="mt-4 space-y-2">
-                  {phase.deliverables.slice(0, 3).map((item) => (
-                    <li key={item} className="text-sm text-yuri-muted leading-relaxed">
+                <ul className="mt-5 space-y-2.5">
+                  {phase.deliverables.map((item) => (
+                    <li key={item} className="text-sm leading-relaxed text-yuri-text-muted">
                       · {item}
                     </li>
                   ))}
                 </ul>
-
-                {phase.cta && (
-                  <Button href={phase.cta.href} variant="ghost" className="mt-6 !text-yuri-ink">
-                    {phase.cta.label}
-                  </Button>
-                )}
               </article>
-            ))}
-          </div>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

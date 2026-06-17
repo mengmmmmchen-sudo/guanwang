@@ -21,7 +21,7 @@ export function Products() {
           {products.items.map((item, index) => (
             <Reveal key={item.id} delay={index * 90} variant={index % 2 === 0 ? "left" : "right"}>
               <TiltCard intensity={12}>
-                <article className="interactive-card group flex min-h-[220px] flex-col rounded-2xl border border-yuri-border/80 bg-yuri-surface-elevated p-8 shadow-[var(--yuri-shadow-sm)]">
+                <article className="interactive-card group flex min-h-[220px] flex-col rounded-2xl border border-yuri-border/80 bg-yuri-surface-elevated p-8 shadow-[var(--yuri-shadow-sm)] transition-all duration-300 hover:border-yuri-accent/35 hover:shadow-[var(--yuri-shadow-md)]">
                   <div className="flex h-11 w-11 items-center justify-center rounded-full border border-yuri-border text-yuri-text transition-all duration-300 group-hover:border-yuri-accent group-hover:text-yuri-accent group-hover:shadow-[0_0_20px_rgba(184,146,90,0.2)]">
                     <FeatureIcon
                       name={item.icon as "target" | "star" | "users" | "database"}

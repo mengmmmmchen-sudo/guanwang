@@ -135,7 +135,8 @@ body {
 }
 
 /* —— 滚动显现 —— */
-html:not(.js-enabled) .reveal {
+html:not(.js-enabled) .reveal,
+html:not(.js-enabled) .reveal-inner {
   opacity: 1;
   transform: none;
   filter: none;
@@ -143,42 +144,50 @@ html:not(.js-enabled) .reveal {
 
 html.js-enabled .reveal:not(.reveal-visible) {
   opacity: 0;
+}
+
+html.js-enabled .reveal:not(.reveal-visible) .reveal-inner {
   transition:
-    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
     filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .reveal {
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-inner {
   transition:
-    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
     filter 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-html.js-enabled .reveal:not(.reveal-visible).reveal-up {
+html.js-enabled .reveal:not(.reveal-visible).reveal-up .reveal-inner {
   transform: translateY(36px);
 }
 
-html.js-enabled .reveal:not(.reveal-visible).reveal-left {
+html.js-enabled .reveal:not(.reveal-visible).reveal-left .reveal-inner {
   transform: translateX(-48px);
 }
 
-html.js-enabled .reveal:not(.reveal-visible).reveal-right {
+html.js-enabled .reveal:not(.reveal-visible).reveal-right .reveal-inner {
   transform: translateX(48px);
 }
 
-html.js-enabled .reveal:not(.reveal-visible).reveal-scale {
+html.js-enabled .reveal:not(.reveal-visible).reveal-scale .reveal-inner {
   transform: scale(0.9);
 }
 
-html.js-enabled .reveal:not(.reveal-visible).reveal-blur {
+html.js-enabled .reveal:not(.reveal-visible).reveal-blur .reveal-inner {
   transform: translateY(20px);
   filter: blur(10px);
 }
 
 .reveal-visible {
   opacity: 1;
+}
+
+.reveal-visible .reveal-inner {
   transform: none;
   filter: none;
 }
@@ -233,10 +242,23 @@ html.js-enabled .reveal:not(.reveal-visible).reveal-blur {
     transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.35s ease;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
 }
 
 .interactive-card:hover {
   transform: translateY(-4px);
+  border-color: rgba(184, 146, 90, 0.35);
+  box-shadow: var(--yuri-shadow-md);
+}
+
+.tilt-card:hover {
+  z-index: 2;
+}
+
+/* 倾斜卡片由 JS 控制 transform，内层只做边框/阴影 */
+.tilt-card .interactive-card:hover {
+  transform: none;
   border-color: rgba(184, 146, 90, 0.35);
   box-shadow: var(--yuri-shadow-md);
 }
@@ -341,12 +363,17 @@ html.js-enabled .reveal:not(.reveal-visible).reveal-blur {
   }
 }
 
-.tilt-card:hover {
-  z-index: 2;
+/* —— 工作流步骤卡片 —— */
+.workflow-steps:has(.workflow-step-card:hover) .workflow-step-card:not(:hover) {
+  border-color: rgba(42, 39, 36, 0.08);
+  background: rgba(253, 251, 247, 0.3);
+  opacity: 0.7;
 }
 
-.tilt-card .interactive-card:hover {
-  transform: none;
+.workflow-step-card:hover {
+  border-color: rgba(184, 146, 90, 0.5);
+  background: var(--yuri-surface-elevated);
+  box-shadow: 0 8px 32px rgba(184, 146, 90, 0.12);
 }
 
 /* —— 导航链接下划线 —— */
@@ -369,17 +396,13 @@ html.js-enabled .reveal:not(.reveal-visible).reveal-blur {
   width: 100%;
 }
 
-/* —— 工作流步骤卡片 —— */
-.workflow-step-card:hover {
-  border-color: rgba(184, 146, 90, 0.35);
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .reveal {
-    opacity: 1;
-    transform: none;
-    filter: none;
-    transition: none;
+  .reveal,
+  .reveal-inner {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
   }
 
   .hero-enter,
@@ -393,6 +416,11 @@ html.js-enabled .reveal:not(.reveal-visible).reveal-blur {
   .interactive-card:hover,
   .tilt-card {
     transform: none !important;
+  }
+
+  .interactive-card:hover {
+    border-color: rgba(184, 146, 90, 0.35);
+    box-shadow: var(--yuri-shadow-md);
   }
 
   .interactive-card-glow::before {

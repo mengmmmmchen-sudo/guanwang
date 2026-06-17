@@ -4,39 +4,47 @@ import { Logo } from "@/components/ui/Logo";
 
 const { footer } = sections;
 
+function FooterColumn({
+  title,
+  links,
+}: {
+  title: string;
+  links: { label: string; href: string }[];
+}) {
+  return (
+    <div>
+      <h4 className="text-[11px] font-medium uppercase tracking-[0.14em] text-yuri-text-muted">
+        {title}
+      </h4>
+      <ul className="mt-4 space-y-2.5">
+        {links.map((link) => (
+          <li key={link.label}>
+            <Link
+              href={link.href}
+              className="text-sm text-yuri-text-secondary transition-colors hover:text-yuri-accent"
+            >
+              {link.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function Footer() {
   return (
     <footer className="border-t border-yuri-border bg-yuri-surface-muted pb-10 pt-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="grid gap-12 lg:grid-cols-[1.1fr_2fr_1fr]">
-          <div>
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-x-8 lg:gap-y-10">
+          <div className="sm:col-span-2 lg:col-span-1">
             <Logo variant="on-light" iconSize={32} />
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-yuri-text-muted">
-              {globalCopy.brand.tagline}
-            </p>
+            <p className="mt-4 text-sm text-yuri-text-muted">{globalCopy.brand.tagline}</p>
           </div>
 
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
-            {footer.columns.map((column) => (
-              <div key={column.title}>
-                <h4 className="text-[11px] font-medium uppercase tracking-[0.14em] text-yuri-text-muted">
-                  {column.title}
-                </h4>
-                <ul className="mt-4 space-y-2.5">
-                  {column.links.map((link) => (
-                    <li key={link.label}>
-                      <Link
-                        href={link.href}
-                        className="text-sm text-yuri-text-secondary transition-colors hover:text-yuri-accent"
-                      >
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          {footer.columns.map((column) => (
+            <FooterColumn key={column.title} title={column.title} links={column.links} />
+          ))}
 
           <div>
             <h4 className="text-[11px] font-medium uppercase tracking-[0.14em] text-yuri-text-muted">

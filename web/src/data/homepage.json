@@ -14,9 +14,8 @@
     "nav": {
       "figmaLayerPath": "Nav",
       "items": [
-        { "id": "nav.products", "label": "产品能力", "href": "#products", "figmaLayerPath": "Nav/Item-Products" },
-        { "id": "nav.solutions", "label": "解决方案", "href": "#solutions", "figmaLayerPath": "Nav/Item-Solutions" },
-        { "id": "nav.cases", "label": "客户案例", "href": "#cases", "figmaLayerPath": "Nav/Item-Cases" },
+        { "id": "nav.products", "label": "产品能力", "href": "/#products", "figmaLayerPath": "Nav/Item-Products" },
+        { "id": "nav.solutions", "label": "解决方案", "href": "/solutions", "figmaLayerPath": "Nav/Item-Solutions" },
         { "id": "nav.technology", "label": "技术", "href": "/technology", "figmaLayerPath": "Nav/Item-Technology" },
         { "id": "nav.about", "label": "关于我们", "href": "/about", "figmaLayerPath": "Nav/Item-About" }
       ],
@@ -340,11 +339,17 @@
           "role": "Builder",
           "headline": "从「交付带宽」到「问题定义」",
           "products": ["Yuri 工作台", "Yuri-Dash"],
-          "comparisons": [
-            { "traditional": "依赖个人调研", "yuri": "自动化调研分析" },
-            { "traditional": "产品设计各自为战", "yuri": "Skill 编排一体化" },
-            { "traditional": "协作边际成本线性增长", "yuri": "Agent 协同，边际成本趋缓" },
-            { "traditional": "写文档、SOP、培训材料", "yuri": "Skill 与知识自动资产化" }
+          "beforeLabel": "过去",
+          "before": [
+            "依赖个人调研",
+            "产品设计各自为战",
+            "协作边际成本线性增长"
+          ],
+          "afterLabel": "现在",
+          "after": [
+            "自动化调研分析",
+            "Skill 编排一体化",
+            "Agent 协同，边际成本趋缓"
           ],
           "cta": { "label": "Builder 解决方案", "href": "/solutions/builder" }
         },
@@ -354,8 +359,15 @@
           "role": "执行团队",
           "headline": "从「接任务」到「协同 Agent」",
           "products": ["Yuri 工作台"],
-          "bullets": [
-            "在统一上下文中接收 Boss 意志结构化后的工作",
+          "beforeLabel": "过去",
+          "before": [
+            "被动接任务，方向靠口头传达",
+            "各自用工具，重复对齐消耗时间",
+            "执行过程不透明，结果难以追溯"
+          ],
+          "afterLabel": "现在",
+          "after": [
+            "统一上下文接收结构化后的工作",
             "与 Agent 协作完成，人工审核把关",
             "全过程透明，减少重复对齐"
           ],
@@ -542,7 +554,7 @@
       "figmaFrame": "Section/Footer",
       "contact": {
         "email": "hello@yuri.ai",
-        "location": "上海 · 中国",
+        "location": "北京 · 中国",
         "linkedin": "https://linkedin.com/company/yuri"
       },
       "columns": [
@@ -564,20 +576,11 @@
           ]
         },
         {
-          "title": "资源",
-          "links": [
-            { "label": "Technology", "href": "/technology" },
-            { "label": "客户案例", "href": "/cases" },
-            { "label": "文档", "href": "/docs" },
-            { "label": "Blog", "href": "/blog" }
-          ]
-        },
-        {
           "title": "公司",
           "links": [
             { "label": "关于我们", "href": "/about" },
-            { "label": "合作模式", "href": "#cooperation" },
-            { "label": "联系我们", "href": "#contact" }
+            { "label": "合作模式", "href": "/cooperation" },
+            { "label": "联系我们", "href": "/#contact" }
           ]
         }
       ],
@@ -587,12 +590,15 @@
   "pages": {
     "technology": {
       "id": "technology",
-      "figmaFrame": "Page/Technology",
       "path": "/technology",
+      "hero": {
+        "title": "Technology",
+        "subtitle": "确定性架构，企业认知注入",
+        "description": "Yuri 的技术底座围绕三个原则构建：输出可控、认知归企业、模型可升级。不是堆功能，而是让组织的判断能力可以积累、审计与传承。"
+      },
       "sections": [
         {
           "id": "technology.deterministic",
-          "figmaLayerPath": "Page/Technology/Section-Deterministic",
           "title": "确定性架构",
           "items": [
             "评估集（质量阀）：系统性评估 AI 输出，支撑模型选型与淘汰",
@@ -602,46 +608,179 @@
         },
         {
           "id": "technology.cognition",
-          "figmaLayerPath": "Page/Technology/Section-Cognition",
           "title": "企业认知注入",
           "items": [
             "定义型知识 → schema（人、事、钱、客户关系）",
             "程序型知识 → schema（硬编码业务流）",
-            "亲知型知识 → context（传感器/一线输入）",
-            "RAG 后验知识增强"
+            "亲知型知识 → context（传感器/一线输入）"
           ]
         },
         {
-          "id": "technology.skillMcp",
-          "figmaLayerPath": "Page/Technology/Section-Skill-MCP",
-          "title": "Skill 与 MCP 集成",
+          "id": "technology.platform",
+          "title": "平台与治理",
           "items": [
-            "Skill 编排：稳定、可追溯的执行环境",
-            "MCP 网关：对接 ERP、钉钉等外部 API",
-            "Skill 市场：标准化插件，状态机自动解锁 API 调用权限"
-          ]
-        },
-        {
-          "id": "technology.modelUpgrade",
-          "figmaLayerPath": "Page/Technology/Section-Model-Upgrade",
-          "title": "模型升级友好",
-          "items": [
-            "决策偏好数据集持续积累",
-            "模型切换不推翻组织系统",
-            "可选：基于企业数据的私有化微调"
-          ]
-        },
-        {
-          "id": "technology.privacy",
-          "figmaLayerPath": "Page/Technology/Section-Privacy",
-          "title": "数据与隐私",
-          "items": [
-            "上下文所有权归企业",
-            "企业认知所有权归企业",
-            "本地版 / 云端版部署选项"
+            "Skill 编排与 MCP 网关：对接 ERP、钉钉等外部系统",
+            "模型升级友好：决策偏好积累，切换不推翻系统",
+            "数据归企业：上下文与认知所有权留在组织内"
           ]
         }
       ]
+    },
+    "about": {
+      "path": "/about",
+      "hero": {
+        "title": "关于 Yuri",
+        "subtitle": "组织认知系统",
+        "description": "Yuri 为管理层打造组织认知系统——帮企业更早发现问题、形成判断、推动执行，并将决策经验沉淀为组织资产。"
+      },
+      "sections": [
+        {
+          "title": "我们在做什么",
+          "items": [
+            "不是 AI 助手，而是面向管理层的组织认知系统",
+            "围绕发现、判断、对齐、沉淀，构建组织认知闭环",
+            "服务年营收 5～10 亿、业务变化快的中型垂直企业"
+          ]
+        },
+        {
+          "title": "如何开始合作",
+          "items": [
+            "从组织体检开始，验证管理意图能否稳定转化为组织语言",
+            "选定种子场景深度落地，用量化结果证明价值",
+            "逐步扩展 Skill 生态与自动化交付能力"
+          ]
+        }
+      ]
+    },
+    "products": {
+      "yuri-eye": {
+        "slug": "yuri-eye",
+        "phase": "发现",
+        "icon": "eye",
+        "name": "Yuri-Eye",
+        "tagline": "看见问题",
+        "hero": {
+          "title": "Yuri-Eye",
+          "subtitle": "持续感知，主动推送关键信息",
+          "description": "Yuri-Eye 持续感知组织内外信号，让风险与机会在窗口期关闭之前主动浮现——不用等汇报，不用靠开会。"
+        },
+        "sections": [
+          {
+            "title": "核心能力",
+            "items": [
+              "持续感知业务数据、一线反馈与外部信号",
+              "识别异常、偏差与潜在风险，按优先级主动推送",
+              "过滤噪音，让管理层看到真正重要的信息",
+              "与 Yuri-X 联动，从「看见」直接进入「判断」"
+            ]
+          },
+          {
+            "title": "适用场景",
+            "items": [
+              "业务波动快，管理层无法实时掌握一线变化",
+              "信息层层过滤，问题总是事后才知道",
+              "多个数据源分散，缺乏统一的感知层",
+              "需要从事后响应转向事前发现"
+            ]
+          }
+        ]
+      },
+      "yuri-x": {
+        "slug": "yuri-x",
+        "phase": "判断",
+        "icon": "star",
+        "name": "Yuri-X",
+        "tagline": "形成判断",
+        "hero": {
+          "title": "Yuri-X",
+          "subtitle": "辅助推演，形成可执行的决策",
+          "description": "Yuri-X 结合企业知识与历史决策偏好，辅助管理层完成推演与判断——把模糊方向变成可执行、可传递的决策。"
+        },
+        "sections": [
+          {
+            "title": "核心能力",
+            "items": [
+              "注入企业 schema 与历史决策上下文",
+              "人机协同完成发散思考、认知模拟与代理推演",
+              "输出可溯源：引用了什么、基于哪些知识，一目了然",
+              "决策偏好持续积累，越用越懂你的组织"
+            ]
+          },
+          {
+            "title": "适用场景",
+            "items": [
+              "方向模糊，需要结构化推演才能形成决策",
+              "关键判断依赖个人经验，无法复制与传承",
+              "通用 AI 缺乏企业上下文，输出不够稳定",
+              "管理层需要随时表达意图并获得结构化反馈"
+            ]
+          }
+        ]
+      },
+      "yuri-workspace": {
+        "slug": "yuri-workspace",
+        "phase": "执行",
+        "icon": "users",
+        "name": "Workspace",
+        "tagline": "推动执行",
+        "hero": {
+          "title": "Workspace",
+          "subtitle": "过程透明，可追踪",
+          "description": "Workspace 在统一上下文中推动执行——管理意图结构化后传递到执行层，与 Agent 协同完成，全过程透明、可追踪。"
+        },
+        "sections": [
+          {
+            "title": "核心能力",
+            "items": [
+              "在统一上下文中接收结构化后的工作任务",
+              "与 Agent 协同推进，人工审核把关",
+              "执行过程全程留痕，减少重复对齐",
+              "关键操作可审计，权限与流程可控"
+            ]
+          },
+          {
+            "title": "适用场景",
+            "items": [
+              "管理意图在传递中失真，执行与决策脱节",
+              "跨团队协作边际成本高，对齐占大量时间",
+              "需要执行过程透明，而非只看结果",
+              "执行团队需要从「接任务」转向「协同 Agent」"
+            ]
+          }
+        ]
+      },
+      "yuri-dash": {
+        "slug": "yuri-dash",
+        "phase": "沉淀",
+        "icon": "database",
+        "name": "Dash",
+        "tagline": "沉淀资产",
+        "hero": {
+          "title": "Dash",
+          "subtitle": "决策与经验，持续优化组织认知",
+          "description": "Dash 将每一次推演、判断与修正沉淀为组织资产——决策偏好数据集持续积累，模型升级不推翻这套系统。"
+        },
+        "sections": [
+          {
+            "title": "核心能力",
+            "items": [
+              "决策与经验结构化沉淀，形成组织数字资产",
+              "评估体系记录每一次判断与修正",
+              "上下文所有权、企业认知所有权留在组织内",
+              "支撑模型选型、升级与私有化微调"
+            ]
+          },
+          {
+            "title": "适用场景",
+            "items": [
+              "业务逻辑锁在少数人脑子里，人走知识走",
+              "AI 试了很多，判断能力却留不下来",
+              "需要可评估、可积累、可传承的 AI 组织资产",
+              "模型升级时希望组织能力不被推翻"
+            ]
+          }
+        ]
+      }
     }
   },
   "wording": {
