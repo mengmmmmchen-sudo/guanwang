@@ -11,8 +11,16 @@ from PIL import Image, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = next(
-    (p for p in [ROOT.parent / "signal.png", ROOT.parent / "single.png"] if p.exists()),
-    ROOT.parent / "single.png",
+    (
+        p
+        for p in [
+            ROOT / "public" / "single.png",
+            ROOT.parent / "signal.png",
+            ROOT.parent / "single.png",
+        ]
+        if p.exists()
+    ),
+    ROOT / "public" / "single.png",
 )
 OUT_TS = ROOT / "src/components/ui/hero-signal-paths.ts"
 OUT_SVG = ROOT / "public/hero-signal.svg"

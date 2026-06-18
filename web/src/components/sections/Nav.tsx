@@ -2,9 +2,12 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { globalCopy } from "@/lib/copy";
+import { getGlobalCopy } from "@/lib/copy";
+import { localizeHref } from "@/lib/i18n";
+import { useLocale } from "@/lib/locale";
 import { Logo } from "@/components/ui/Logo";
 import { Button } from "@/components/ui/Button";
+import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 
 /** 与页面从上到下的区块顺序一致，scroll spy 取最后一个进入视口的区块 */
 const SECTION_IDS = [
@@ -21,6 +24,8 @@ interface NavProps {
 }
 
 export function Nav({ theme = "dark" }: NavProps) {
+  const locale = useLocale();
+  const globalCopy = getGlobalCopy(locale);
   const [scrolled, setScrolled] = useState(theme === "light");
   const [activeSection, setActiveSection] = useState<string | null>(null);
   const isLight = theme === "light";
@@ -74,13 +79,17 @@ export function Nav({ theme = "dark" }: NavProps) {
   return (
     <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${headerClass}`}>
       <nav className="mx-auto grid max-w-7xl grid-cols-[1fr_auto_1fr] items-center px-6 py-5 lg:px-10">
-        <Logo variant={isLight ? "on-light" : "on-dark"} iconSize={34} />
+        <Logo
+          variant={isLight ? "on-light" : "on-dark"}
+          iconSize={34}
+          href={localizeHref("/", locale)}
+        />
 
         <ul className="hidden items-center justify-center gap-8 md:flex">
           {globalCopy.nav.items.map((item) => (
             <li key={item.id}>
               <Link
-                href={item.href}
+                href={localizeHref(item.href, locale)}
                 className={`nav-link text-[13px] tracking-wide transition-colors ${linkClass(item.href)}`}
               >
                 {item.label}
@@ -89,9 +98,10 @@ export function Nav({ theme = "dark" }: NavProps) {
           ))}
         </ul>
 
-        <div className="flex justify-end">
+        <div className="flex items-center justify-end gap-3">
+          <LanguageSwitcher theme={isLight ? "light" : "dark"} />
           <Button
-            href={globalCopy.nav.cta.href}
+            href={localizeHref(globalCopy.nav.cta.href, locale)}
             variant={isLight ? "accent" : "secondary"}
             className="!px-5 !py-2.5 text-xs md:text-sm"
           >

@@ -10,6 +10,36 @@
     "brand": "Yuri",
     "notes": "plain 字段供 Figma 文本层直接粘贴；segments 供前端富文本渲染；figmaLayerPath 供设计稿图层命名对齐"
   },
+  "ui": {
+    "contact": "联系",
+    "home": "首页",
+    "relatedReading": "相关阅读",
+    "learnMore": "了解更多 →",
+    "relatedProducts": "相关产品：",
+    "breadcrumbLabel": "面包屑",
+    "languageSwitch": { "zh": "中文", "en": "EN" },
+    "solutionsTag": "解决方案",
+    "technologyTag": "技术",
+    "productsTag": "产品",
+    "cases": {
+      "title": "客户案例 — Yuri",
+      "description": "Yuri 客户案例与落地实践。",
+      "heading": "客户案例",
+      "subtitle": "落地实践，敬请期待",
+      "body": "我们正在整理首批客户的落地案例。若你希望了解 Yuri 如何适配你的组织，欢迎通过页面底部的预约演示与我们联系，我们可以针对你的场景做初步对齐。"
+    },
+    "solutionsPage": {
+      "title": "解决方案 — Yuri",
+      "subtitle": "为组织中的关键角色而设计",
+      "description": "CEO、Builder、执行团队——不同角色面对不同挑战，Yuri 提供针对性的组织认知解决方案。"
+    },
+    "cooperationPage": {
+      "title": "合作模式 — Yuri",
+      "subtitle": "从组织体检到种子场景"
+    },
+    "productFallbackTitle": "产品 — Yuri",
+    "solutionFallbackTitle": "解决方案 — Yuri"
+  },
   "global": {
     "nav": {
       "figmaLayerPath": "Nav",
@@ -331,7 +361,58 @@
             "AI 辅助形成判断",
             "组织自动保持对齐"
           ],
-          "cta": { "label": "CEO 解决方案", "href": "/solutions/ceo" }
+          "cta": { "label": "CEO 解决方案", "href": "/solutions/ceo" },
+          "page": {
+            "hero": {
+              "subtitle": "从「管」到「定义」",
+              "description": "Yuri 帮 CEO 建立组织认知闭环：Yuri-Eye 让关键信息在窗口期关闭前主动浮现，Yuri-X 结合企业知识与历史决策辅助推演——把模糊方向变成可执行、可传递的判断，并将经验沉淀为组织资产。"
+            },
+            "flow": {
+              "title": "管理层工作闭环",
+              "subtitle": "发现 → 判断 → 对齐 → 沉淀",
+              "steps": [
+                {
+                  "label": "发现",
+                  "product": "Yuri-Eye",
+                  "body": "持续感知组织内外信号，过滤噪音，按优先级推送真正重要的变化——不用等汇报，不用靠开会。"
+                },
+                {
+                  "label": "判断",
+                  "product": "Yuri-X",
+                  "body": "注入企业 schema 与决策上下文，人机协同完成发散思考、认知模拟与代理推演——AI 代入场景预演决策后果，输出可溯源。"
+                },
+                {
+                  "label": "对齐",
+                  "body": "结构化决策向下传递，减少口头传达中的失真与滞后，让执行层在同一上下文里理解「为什么」。"
+                },
+                {
+                  "label": "沉淀",
+                  "product": "Dash",
+                  "body": "每一次判断与修正进入偏好数据集，决策能力持续积累——模型升级，不推翻这套系统。"
+                }
+              ]
+            },
+            "challenges": {
+              "title": "CEO 的典型挑战",
+              "subtitle": "不是缺数据，是信息总是来得太晚、传得太偏",
+              "items": [
+                "信息从一线到决策层层层过滤，看到问题时窗口往往已经关闭",
+                "方向依赖个人经验判断，难以复制，也难以传承给下一任管理层",
+                "大量时间花在开会收集信息与重复对齐，而非真正做判断",
+                "管理意图在传递中失真，执行与决策经常脱节"
+              ]
+            },
+            "support": {
+              "title": "Yuri 如何支持 CEO",
+              "subtitle": "Eye 感知 · X 推演 · 结构化传递 · 偏好沉淀",
+              "items": [
+                "Yuri-Eye 建立统一感知层，持续集成业务数据与一线反馈，按优先级主动推送关键变化",
+                "Yuri-X 结合企业 schema 与历史决策偏好，辅助认知模拟与代理推演——输出可溯源、可复现",
+                "重要信息主动浮现、判断前置完成，管理层减少被动开会，把时间留给校准方向与做决策",
+                "判断结果结构化传递至执行层，全员在同一上下文对齐，不再依赖口头层层转述"
+              ]
+            }
+          }
         },
         {
           "id": "solutions.builder",
@@ -351,7 +432,54 @@
             "Skill 编排一体化",
             "Agent 协同，边际成本趋缓"
           ],
-          "cta": { "label": "Builder 解决方案", "href": "/solutions/builder" }
+          "cta": { "label": "Builder 解决方案", "href": "/solutions/builder" },
+          "page": {
+            "hero": {
+              "subtitle": "产品 · 交付 · 数字化负责人",
+              "description": "Yuri 帮 Builder 把精力从重复调研、写文档和流程对齐，转向问题定义与 Skill 编排——工作台推动人机协同交付，Dash 统一管理知识、Skill 与质量，让能力沉淀下来而不是随项目结束而消散。"
+            },
+            "flow": {
+              "title": "从调研到资产化",
+              "subtitle": "定义 → 编排 → 沉淀",
+              "steps": [
+                {
+                  "label": "定义",
+                  "product": "Yuri 工作台",
+                  "body": "自动化调研与分析，把问题边界和方案空间结构化——减少对个人调研带宽的依赖，让 Builder 聚焦「定义什么值得做」。"
+                },
+                {
+                  "label": "编排",
+                  "product": "Yuri-Dash",
+                  "body": "Skill 编排一体化，对接 ERP、钉钉等系统——产品设计、业务流与 Agent 能力在同一条链路里迭代，而非各自为战。"
+                },
+                {
+                  "label": "沉淀",
+                  "product": "Yuri-Dash",
+                  "body": "RAG 知识、评估集与 Skill 自动资产化——文档、SOP 与业务逻辑进入组织库，协作边际成本趋缓，越用越强。"
+                }
+              ]
+            },
+            "challenges": {
+              "title": "Builder 的典型挑战",
+              "subtitle": "不是缺工具，是交付带宽被重复劳动占满",
+              "items": [
+                "大量时间花在调研、写文档和对齐，问题定义反而被挤压",
+                "产品、交付、运营各自用工具，Skill 与知识难以复用",
+                "协作规模一扩大，对齐成本线性上升，边际效益递减",
+                "业务流锁在个人经验或 Prompt 里，项目结束能力就散掉"
+              ]
+            },
+            "support": {
+              "title": "Yuri 如何支持 Builder",
+              "subtitle": "工作台定义与交付 · Dash 编排与沉淀",
+              "items": [
+                "工作台自动化调研与分析，输出结构化的问题定义与方案空间，释放定义带宽",
+                "Dash 一体化 Skill 编排，对接 ERP、钉钉等系统，产品、交付、运营共用同一能力链路",
+                "工作台 Agent 协同推进执行，协作规模扩大时边际对齐成本趋缓",
+                "Dash 将 RAG 知识、评估集与 Skill 沉淀为组织资产，能力随项目积累而非随人散失"
+              ]
+            }
+          }
         },
         {
           "id": "solutions.execution",
@@ -371,7 +499,54 @@
             "与 Agent 协作完成，人工审核把关",
             "全过程透明，减少重复对齐"
           ],
-          "cta": { "label": "执行团队方案", "href": "/solutions/execution" }
+          "cta": { "label": "执行团队方案", "href": "/solutions/execution" },
+          "page": {
+            "hero": {
+              "subtitle": "员工 · 业务团队 · 一线执行",
+              "description": "Yuri 工作台把管理层的判断结构化后传递到执行层——员工在统一上下文中接收工作、与 Agent 协同推进，关键节点人工审核，全过程透明可追踪。"
+            },
+            "flow": {
+              "title": "从接任务到协同交付",
+              "subtitle": "接收 → 协同 → 交付",
+              "steps": [
+                {
+                  "label": "接收",
+                  "product": "Yuri 工作台",
+                  "body": "接收结构化任务单，附带目标、背景与依据——不用猜方向，不用等口头传达补全上下文。"
+                },
+                {
+                  "label": "协同",
+                  "product": "Yuri 工作台",
+                  "body": "与 Agent 在同一界面协作推进，重复性工作交给 Agent，人聚焦审核与关键判断。"
+                },
+                {
+                  "label": "交付",
+                  "product": "Yuri 工作台",
+                  "body": "执行过程全程留痕，进度与产出可追溯——减少反复对齐，结果一目了然。"
+                }
+              ]
+            },
+            "challenges": {
+              "title": "执行团队的典型挑战",
+              "subtitle": "不是不够努力，是上下文总在传递中丢失",
+              "items": [
+                "被动接任务，方向靠口头传达，执行前就要猜管理层真正要什么",
+                "各自用工具，信息散落多处，重复对齐占去大量工作时间",
+                "执行过程不透明，进度与产出难以追溯，出了问题无法快速回溯",
+                "关键节点缺乏审核机制，质量与权限边界难以管控"
+              ]
+            },
+            "support": {
+              "title": "Yuri 如何支持执行团队",
+              "subtitle": "工作台统一接收 · Agent 协同 · 全程留痕",
+              "items": [
+                "工作台分发结构化任务单，附带完整上下文、目标与依据，无需靠猜",
+                "员工与 Agent 在同一界面协作，减少跨工具切换与重复同步",
+                "执行过程全程留痕，进度、产出与变更可追溯、可审计",
+                "关键节点设置人工审核，权限与流程边界清晰可控"
+              ]
+            }
+          }
         }
       ]
     },
@@ -452,11 +627,11 @@
       "intro": {
         "id": "cooperation.intro",
         "figmaLayerPath": "Section/Cooperation/Intro",
-        "plain": "从组织体检到种子场景，用可量化的价值证明，再逐步扩展自动化能力。面向年营收 5～10 亿的垂直领域公司，业务变动强依赖创始人直觉的中型企业。",
+        "plain": "从组织体检到种子场景，用可量化的价值证明，再逐步扩展自动化能力。适合业务变化快、管理层需要持续对齐与判断的企业。",
         "segments": [
-          { "text": "从组织体检到种子场景，用可量化的价值证明，再逐步扩展自动化能力。面向年营收 ", "emphasis": false },
-          { "text": "5～10 亿", "emphasis": true },
-          { "text": " 的垂直领域公司，业务变动强依赖创始人直觉的中型企业。", "emphasis": false }
+          { "text": "从组织体检到种子场景，用可量化的价值证明，再逐步扩展自动化能力。适合", "emphasis": false },
+          { "text": "业务变化快、管理层需要持续对齐与判断", "emphasis": true },
+          { "text": "的企业。", "emphasis": false }
         ]
       },
       "phases": [
@@ -639,7 +814,7 @@
           "items": [
             "不是 AI 助手，而是面向管理层的组织认知系统",
             "围绕发现、判断、对齐、沉淀，构建组织认知闭环",
-            "服务年营收 5～10 亿、业务变化快的中型垂直企业"
+            "适合业务变化快、管理层需更早发现问题并形成判断的企业"
           ]
         },
         {

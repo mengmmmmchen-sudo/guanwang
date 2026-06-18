@@ -129,6 +129,59 @@ body {
   font-family: var(--font-noto-serif), "Noto Serif SC", Georgia, serif;
 }
 
+/* English: Latin serif, looser leading, wider measure — same layout tokens feel cramped otherwise */
+[data-locale="en"] .font-serif {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+[data-locale="en"] .leading-tight {
+  line-height: 1.2;
+}
+
+[data-locale="en"] .leading-snug {
+  line-height: 1.48;
+}
+
+[data-locale="en"] .leading-relaxed {
+  line-height: 1.75;
+}
+
+[data-locale="en"] .text-sm {
+  line-height: 1.65;
+}
+
+[data-locale="en"] .text-base {
+  line-height: 1.7;
+}
+
+[data-locale="en"] .tracking-tight {
+  letter-spacing: -0.015em;
+}
+
+[data-locale="en"] .max-w-3xl {
+  max-width: 48rem;
+}
+
+[data-locale="en"] .max-w-2xl {
+  max-width: 42rem;
+}
+
+[data-locale="en"] .interactive-card {
+  padding: 2.125rem;
+}
+
+[data-locale="en"] .interactive-card .text-sm {
+  line-height: 1.68;
+}
+
+[data-locale="en"] .space-y-2\.5 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.6875rem;
+}
+
+[data-locale="en"] .space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.875rem;
+}
+
 ::selection {
   background: rgba(184, 146, 90, 0.22);
   color: var(--yuri-text);
@@ -374,6 +427,22 @@ html.js-enabled .reveal:not(.reveal-visible).reveal-blur .reveal-inner {
   border-color: rgba(184, 146, 90, 0.5);
   background: var(--yuri-surface-elevated);
   box-shadow: 0 8px 32px rgba(184, 146, 90, 0.12);
+}
+
+[data-locale="en"] .workflow-step-card {
+  min-height: 248px;
+}
+
+@media (min-width: 768px) {
+  [data-locale="en"] .workflow-step-card {
+    min-height: 260px;
+  }
+}
+
+@media (min-width: 1280px) {
+  [data-locale="en"] .workflow-step-card {
+    min-height: 280px;
+  }
 }
 
 /* —— 导航链接下划线 —— */

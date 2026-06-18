@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { ContentBlock } from "@/components/layout/ContentBlock";
-import { PageHero } from "@/components/layout/PageHero";
-import { RelatedLinks } from "@/components/layout/RelatedLinks";
-import { SubPageShell } from "@/components/layout/SubPageShell";
-import { getOtherProducts, getProductPage, getProductSlugs, relatedLinksTitle } from "@/lib/pages";
+import { getCopy } from "@/lib/copy";
+import { getProductPage, getProductSlugs } from "@/lib/pages";
+import { ProductPage } from "@/views/ProductPage";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -16,8 +13,9 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const product = getProductPage(slug);
-  if (!product) return { title: "产品 — Yuri" };
+  const product = getProductPage(slug, "zh");
+  const copy = getCopy("zh");
+  if (!product) return { title: copy.ui.productFallbackTitle };
 
   return {
     title: `${product.name} — Yuri`,
@@ -25,35 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function ProductPage({ params }: Props) {
+export default async function Page({ params }: Props) {
   const { slug } = await params;
-  const product = getProductPage(slug);
-  if (!product) notFound();
-
-  return (
-    <SubPageShell>
-      <PageHero
-        breadcrumb={[
-          { label: "首页", href: "/" },
-          { label: "产品能力", href: "/#products" },
-          { label: product.name },
-        ]}
-        tag={product.phase}
-        title={product.hero.title}
-        subtitle={product.hero.subtitle}
-        description={product.hero.description}
-      />
-
-      {product.sections.map((section, index) => (
-        <ContentBlock
-          key={section.title}
-          index={index}
-          title={section.title}
-          items={section.items}
-        />
-      ))}
-
-      <RelatedLinks title={relatedLinksTitle} links={getOtherProducts(slug)} />
-    </SubPageShell>
-  );
+  return <ProductPage locale="zh" slug={slug} />;
 }

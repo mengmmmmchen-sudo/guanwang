@@ -9,9 +9,15 @@ const path = require("path");
 const { execSync } = require("child_process");
 
 const root = path.join(__dirname, "..");
-const src = fs.existsSync(path.join(root, "../yuri-icon.png"))
-  ? path.join(root, "../yuri-icon.png")
-  : path.join(root, "../../yuri-icon.png");
+const srcCandidates = [
+  path.join(root, "public/yuri-icon.png"),
+  path.join(root, "../yuri-icon.png"),
+  path.join(root, "../../yuri-icon.png"),
+];
+const src = srcCandidates.find((p) => fs.existsSync(p));
+if (!src) {
+  throw new Error(`yuri-icon.png not found (tried: ${srcCandidates.join(", ")})`);
+}
 const traceInput = path.join(root, "public/yuri-trace-input.png");
 
 execSync(

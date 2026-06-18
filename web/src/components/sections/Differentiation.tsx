@@ -1,10 +1,11 @@
-import { sections } from "@/lib/copy";
+import { getSections } from "@/lib/copy";
+import type { Locale } from "@/lib/i18n";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { RichText } from "@/components/ui/RichText";
 
-const { differentiation } = sections;
+export function Differentiation({ locale }: { locale: Locale }) {
+  const { differentiation } = getSections(locale);
 
-export function Differentiation() {
   return (
     <section id="differentiation" className="bg-yuri-deep py-24 md:py-32 text-yuri-text-on-deep">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">

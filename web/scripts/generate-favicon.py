@@ -9,9 +9,18 @@ from pathlib import Path
 from PIL import Image, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT.parent / "yuri-icon.png"
-if not SRC.exists():
-    SRC = ROOT.parent.parent / "yuri-icon.png"
+SRC = next(
+    (
+        p
+        for p in [
+            ROOT / "public" / "yuri-icon.png",
+            ROOT.parent / "yuri-icon.png",
+            ROOT.parent.parent / "yuri-icon.png",
+        ]
+        if p.exists()
+    ),
+    ROOT / "public" / "yuri-icon.png",
+)
 
 PUBLIC = ROOT / "public"
 APP = ROOT / "src" / "app"

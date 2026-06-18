@@ -14,6 +14,9 @@ dist-ssr/
 *.log
 npm-debug.log*
 
+# page export snapshots (npm run export:page)
+exports/
+
 # os / editor
 .DS_Store
 .idea/

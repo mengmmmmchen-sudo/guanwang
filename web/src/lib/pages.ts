@@ -1,28 +1,46 @@
-import { copy, sections } from "@/lib/copy";
+import type { Locale } from "@/lib/i18n";
+import { getCopy, getGlobalCopy, getPages, getSections } from "@/lib/copy";
 
-export const pages = copy.pages;
-
-export type ProductSlug = keyof typeof pages.products;
-
-export function getProductSlugs(): ProductSlug[] {
-  return Object.keys(pages.products) as ProductSlug[];
+export function getUi(locale: Locale = "zh") {
+  return getCopy(locale).ui;
 }
 
-export function getProductPage(slug: string) {
-  return pages.products[slug as ProductSlug] ?? null;
+export function getDemoCta(locale: Locale = "zh") {
+  const global = getGlobalCopy(locale);
+  return {
+    label: global.nav.cta.label,
+    href: global.nav.cta.href,
+  };
+}
+
+export function getRelatedLinksTitle(locale: Locale = "zh") {
+  return getUi(locale).relatedReading;
+}
+
+export { getPages, getPages as pages };
+
+export type ProductSlug = keyof ReturnType<typeof getPages>["products"];
+
+export function getProductSlugs(): ProductSlug[] {
+  return Object.keys(getPages("zh").products) as ProductSlug[];
+}
+
+export function getProductPage(slug: string, locale: Locale = "zh") {
+  return getPages(locale).products[slug as ProductSlug] ?? null;
 }
 
 export function getSolutionSlugs() {
-  return sections.solutions.roles.map((role) => role.id.replace("solutions.", ""));
+  return getSections("zh").solutions.roles.map((role) => role.id.replace("solutions.", ""));
 }
 
-export function getSolutionPage(slug: string) {
-  return sections.solutions.roles.find((role) => role.id === `solutions.${slug}`) ?? null;
+export function getSolutionPage(slug: string, locale: Locale = "zh") {
+  return getSections(locale).solutions.roles.find((role) => role.id === `solutions.${slug}`) ?? null;
 }
 
-export function resolveProductHref(name: string): string | null {
+export function resolveProductHref(name: string, locale: Locale = "zh"): string | null {
   const normalized = name.toLowerCase().replace(/\s+/g, "");
-  const item = sections.products.items.find((product) => {
+  const items = getSections(locale).products.items;
+  const item = items.find((product) => {
     const productName = product.name.toLowerCase().replace(/\s+/g, "");
     return (
       product.name === name ||
@@ -34,8 +52,8 @@ export function resolveProductHref(name: string): string | null {
   return item?.cta.href ?? null;
 }
 
-export function getOtherProducts(currentSlug: string) {
-  return sections.products.items
+export function getOtherProducts(currentSlug: string, locale: Locale = "zh") {
+  return getSections(locale).products.items
     .filter((item) => item.slug !== currentSlug)
     .map((item) => ({
       label: item.name,
@@ -44,10 +62,7 @@ export function getOtherProducts(currentSlug: string) {
     }));
 }
 
-export const demoCta = {
-  label: "预约演示",
-  href: copy.global.nav.cta.href,
-};
-
-/** 二级页 RelatedLinks 统一标题 */
-export const relatedLinksTitle = "相关阅读";
+/** @deprecated use getDemoCta(locale) */
+export const demoCta = getDemoCta("zh");
+/** @deprecated use getRelatedLinksTitle(locale) */
+export const relatedLinksTitle = getRelatedLinksTitle("zh");

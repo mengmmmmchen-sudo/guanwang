@@ -1,10 +1,12 @@
-import { sections } from "@/lib/copy";
+import { getSections } from "@/lib/copy";
+import type { Locale } from "@/lib/i18n";
+import { localizeHref } from "@/lib/i18n";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
-const { footerCta } = sections;
+export function FooterCta({ locale }: { locale: Locale }) {
+  const { footerCta } = getSections(locale);
 
-export function FooterCta() {
   return (
     <section id="contact" className="border-t border-yuri-border bg-yuri-surface py-16 md:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-6 md:flex-row md:items-center md:justify-between lg:px-10">
@@ -18,7 +20,7 @@ export function FooterCta() {
         </Reveal>
 
         <Reveal delay={150} variant="scale" className="flex shrink-0 flex-col items-start gap-2 md:items-end">
-          <Button href={footerCta.cta.href} variant="accent" className="!px-8 !py-3.5">
+          <Button href={localizeHref(footerCta.cta.href, locale)} variant="accent" className="!px-8 !py-3.5">
             {footerCta.cta.label}
           </Button>
           {footerCta.note && (

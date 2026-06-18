@@ -8,8 +8,8 @@ interface HeroLogoProps {
 }
 
 /**
- * Hero 品牌符号 — 矢量 SVG（由 signal/single.png 骨架提取）
- * 源文件：public/hero-signal.svg · npm run generate:signal-logo
+ * Hero 品牌符号 — 矢量 SVG（由 single.png 骨架提取，路径在 hero-signal-paths.ts）
+ * 重新生成：npm run generate:signal-logo
  */
 export function HeroLogo({ className = "" }: HeroLogoProps) {
   return (

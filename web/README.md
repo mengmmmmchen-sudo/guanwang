@@ -45,3 +45,5 @@ npm run dev
 ```bash
 cp ../copy/homepage.zh-CN.json src/data/homepage.json
 ```
+
+英文文案独立维护于 `src/data/homepage.en.json`。只改英文排版/布局时见 [docs/I18N-EN-ONLY.md](./docs/I18N-EN-ONLY.md)。

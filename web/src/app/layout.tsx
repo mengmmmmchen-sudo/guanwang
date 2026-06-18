@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { LocaleProvider } from "@/lib/locale";
 
 export const metadata: Metadata = {
   title: "Yuri — AI 原生组织中枢系统",
@@ -35,7 +36,9 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full antialiased">{children}</body>
+      <body className="min-h-full antialiased">
+        <LocaleProvider locale="zh">{children}</LocaleProvider>
+      </body>
     </html>
   );
 }

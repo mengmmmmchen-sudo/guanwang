@@ -1,0 +1,985 @@
+{
+  "$schema": "./copy-schema.json",
+  "_meta": {
+    "version": "1.0.0",
+    "locale": "en-US",
+    "page": "homepage",
+    "source": "官网文案-修订版.md",
+    "updatedAt": "2026-06-03",
+    "changelog": "v3: Aligned with UI design — organizational cognitive system narrative, discover/judge/align/retain closed loop",
+    "brand": "Yuri",
+    "notes": "plain fields are for direct paste into Figma text layers; segments are for frontend rich-text rendering; figmaLayerPath aligns with design layer naming"
+  },
+  "ui": {
+    "contact": "Contact",
+    "home": "Home",
+    "relatedReading": "Related reading",
+    "learnMore": "Learn more →",
+    "relatedProducts": "Related products:",
+    "breadcrumbLabel": "Breadcrumb",
+    "languageSwitch": { "zh": "中文", "en": "EN" },
+    "solutionsTag": "Solutions",
+    "technologyTag": "Technology",
+    "productsTag": "Products",
+    "cases": {
+      "title": "Customer Stories — Yuri",
+      "description": "Yuri customer stories and implementation practices.",
+      "heading": "Customer Stories",
+      "subtitle": "Implementation practices — coming soon",
+      "body": "We are preparing our first customer implementation stories. If you want to explore how Yuri fits your organization, book a demo via the footer CTA — we can align on your scenario in an initial conversation."
+    },
+    "solutionsPage": {
+      "title": "Solutions — Yuri",
+      "subtitle": "Designed for key roles in your organization",
+      "description": "CEO, Builder, and execution teams — each role faces different friction. Yuri meets them where they work."
+    },
+    "cooperationPage": {
+      "title": "How we partner — Yuri",
+      "subtitle": "From assessment to seed scenarios"
+    },
+    "productFallbackTitle": "Products — Yuri",
+    "solutionFallbackTitle": "Solutions — Yuri"
+  },
+  "global": {
+    "nav": {
+      "figmaLayerPath": "Nav",
+      "items": [
+        { "id": "nav.products", "label": "Products", "href": "/#products", "figmaLayerPath": "Nav/Item-Products" },
+        { "id": "nav.solutions", "label": "Solutions", "href": "/solutions", "figmaLayerPath": "Nav/Item-Solutions" },
+        { "id": "nav.technology", "label": "Technology", "href": "/technology", "figmaLayerPath": "Nav/Item-Technology" },
+        { "id": "nav.about", "label": "About", "href": "/about", "figmaLayerPath": "Nav/Item-About" }
+      ],
+      "cta": {
+        "id": "nav.cta",
+        "label": "Book a demo",
+        "href": "https://dev-yurimaster.tasow.com",
+        "variant": "primary",
+        "figmaLayerPath": "Nav/CTA-Primary"
+      }
+    },
+    "brand": {
+      "name": "Yuri",
+      "tagline": "How leadership stays ahead"
+    }
+  },
+  "sections": {
+    "hero": {
+      "id": "hero",
+      "figmaFrame": "Section/Hero",
+      "anchor": "top",
+      "title": {
+        "id": "hero.title",
+        "figmaLayerPath": "Section/Hero/Title",
+        "lines": ["How leadership stays ahead."],
+        "plain": "How leadership stays ahead."
+      },
+      "subtitle": {
+        "id": "hero.subtitle",
+        "figmaLayerPath": "Section/Hero/Subtitle",
+        "lines": ["See it early.", "Decide with context.", "Align the org."],
+        "plain": "See it early. Decide with context. Align the org."
+      },
+      "body": {
+        "id": "hero.body",
+        "figmaLayerPath": "Section/Hero/Body",
+        "plain": "Yuri helps leadership teams see risks sooner, decide with context, and retain what the organization learns."
+      },
+      "ctas": [
+        {
+          "id": "hero.cta.primary",
+          "label": "Book a demo",
+          "href": "https://dev-yurimaster.tasow.com",
+          "variant": "primary",
+          "figmaLayerPath": "Section/Hero/CTA-Primary"
+        },
+        {
+          "id": "hero.cta.secondary",
+          "label": "Explore products",
+          "href": "#products",
+          "variant": "secondary",
+          "figmaLayerPath": "Section/Hero/CTA-Secondary"
+        }
+      ]
+    },
+    "painPoints": {
+      "id": "pain-points",
+      "figmaFrame": "Section/Pain-Points",
+      "anchor": "pain-points",
+      "heading": {
+        "id": "painPoints.heading",
+        "figmaLayerPath": "Section/Pain-Points/Heading",
+        "plain": "The problem isn't too few meetings — it's that by the time information reaches you, it's already wrong."
+      },
+      "intro": {
+        "id": "painPoints.intro",
+        "figmaLayerPath": "Section/Pain-Points/Intro",
+        "lines": [
+          "Your problem was never a lack of data.",
+          "It's that critical information always reaches you last.",
+          "Your direction was never unheard.",
+          "It gets distorted as it passes through layer after layer."
+        ],
+        "plain": "Your problem was never a lack of data. It's that critical information always reaches you last. Your direction was never unheard. It gets distorted as it passes through layer after layer."
+      },
+      "cards": [
+        {
+          "id": "painPoints.card.1",
+          "figmaLayerPath": "Section/Pain-Points/Card-01",
+          "icon": "risk-late",
+          "title": "Risks and deviations surface only after the fact",
+          "body": "Information traveling from the front line to leadership is often filtered through many layers. By the time you see the problem, the window to act is often closed."
+        },
+        {
+          "id": "painPoints.card.2",
+          "figmaLayerPath": "Section/Pain-Points/Card-02",
+          "icon": "intent-distortion",
+          "title": "Your intent gets lost in translation",
+          "body": "A single directional statement loses precision through meetings, documents, and reports. The organization stays busy — but not necessarily in the same direction."
+        },
+        {
+          "id": "painPoints.card.3",
+          "figmaLayerPath": "Section/Pain-Points/Card-03",
+          "icon": "knowledge-loss",
+          "title": "Business logic and context live in a few people's heads",
+          "body": "Critical judgments depend on individual experience — when people leave, knowledge leaves with them. New hires ramp slowly, and the organization can't replicate \"that person's brain.\""
+        },
+        {
+          "id": "painPoints.card.4",
+          "figmaLayerPath": "Section/Pain-Points/Card-04",
+          "icon": "ai-no-asset",
+          "title": "You've tried AI, but judgment doesn't stick",
+          "body": "Tools rotate in and out, yet the organization's way of deciding doesn't get stronger. Every decision still depends on individual experience — impossible to replicate or pass on."
+        }
+      ]
+    },
+    "positioning": {
+      "id": "positioning",
+      "figmaFrame": "Section/Positioning",
+      "anchor": "what-is-yuri",
+      "heading": {
+        "id": "positioning.heading",
+        "figmaLayerPath": "Section/Positioning/Heading",
+        "plain": "What is Yuri"
+      },
+      "intro": {
+        "id": "positioning.intro",
+        "figmaLayerPath": "Section/Positioning/Intro",
+        "plain": "Not another AI assistant — a system for how leadership teams see, decide, and align."
+      },
+      "pillars": [
+        {
+          "id": "positioning.pillar.discover",
+          "icon": "eye",
+          "label": "See",
+          "description": "Important information surfaces early — risks and opportunities seen sooner.",
+          "figmaLayerPath": "Section/Positioning/Pillar-Discover"
+        },
+        {
+          "id": "positioning.pillar.judge",
+          "icon": "target",
+          "label": "Decide",
+          "description": "Combine company knowledge and past decisions to support reasoning — and better calls.",
+          "figmaLayerPath": "Section/Positioning/Pillar-Judge"
+        },
+        {
+          "id": "positioning.pillar.align",
+          "icon": "users",
+          "label": "Align",
+          "description": "Keep management intent stable as it flows through the organization, driving continuous alignment.",
+          "figmaLayerPath": "Section/Positioning/Pillar-Align"
+        }
+      ]
+    },
+    "workflow": {
+      "id": "workflow",
+      "figmaFrame": "Section/Workflow",
+      "anchor": "how-it-works",
+      "heading": {
+        "id": "workflow.heading",
+        "figmaLayerPath": "Section/Workflow/Heading",
+        "plain": "How Yuri works"
+      },
+      "intro": {
+        "id": "workflow.intro",
+        "figmaLayerPath": "Section/Workflow/Intro",
+        "plain": "See, decide, execute, retain — one loop that compounds over time."
+      },
+      "steps": [
+        {
+          "id": "workflow.step.1",
+          "stepNumber": 1,
+          "icon": "eye",
+          "phase": "See",
+          "product": "Yuri-Eye",
+          "figmaLayerPath": "Section/Workflow/Step-01",
+          "title": "See",
+          "body": "Sense what matters. Surfaces before you have to ask."
+        },
+        {
+          "id": "workflow.step.2",
+          "stepNumber": 2,
+          "icon": "target",
+          "phase": "Decide",
+          "product": "Yuri-X",
+          "figmaLayerPath": "Section/Workflow/Step-02",
+          "title": "Decide",
+          "body": "Reason with context. Decisions the org can run with."
+        },
+        {
+          "id": "workflow.step.3",
+          "stepNumber": 3,
+          "icon": "plane",
+          "phase": "Execute",
+          "product": "Workspace",
+          "figmaLayerPath": "Section/Workflow/Step-03",
+          "title": "Execute",
+          "body": "Execute in one place — transparent end to end."
+        },
+        {
+          "id": "workflow.step.4",
+          "stepNumber": 4,
+          "icon": "database",
+          "phase": "Retain",
+          "product": "Dash",
+          "figmaLayerPath": "Section/Workflow/Step-04",
+          "title": "Retain",
+          "body": "Keep what you learn. The org compounds over time."
+        }
+      ]
+    },
+    "products": {
+      "id": "products",
+      "figmaFrame": "Section/Products",
+      "anchor": "products",
+      "heading": {
+        "id": "products.heading",
+        "figmaLayerPath": "Section/Products/Heading",
+        "plain": "Products"
+      },
+      "intro": {
+        "id": "products.intro",
+        "figmaLayerPath": "Section/Products/Intro",
+        "plain": "See, decide, execute — one closed loop for leadership."
+      },
+      "items": [
+        {
+          "id": "products.yuri-eye",
+          "slug": "yuri-eye",
+          "icon": "target",
+          "name": "Yuri-Eye",
+          "tagline": "See the problem",
+          "positioning": "Continuously sense organizational risks and opportunities — so important information surfaces on its own.",
+          "cta": { "label": "Learn more", "href": "/products/yuri-eye" }
+        },
+        {
+          "id": "products.yuri-x",
+          "slug": "yuri-x",
+          "icon": "star",
+          "name": "Yuri-X",
+          "tagline": "Decide with context",
+          "positioning": "Reason with company context — turn vague direction into calls people can execute.",
+          "cta": { "label": "Learn more", "href": "/products/yuri-x" }
+        },
+        {
+          "id": "products.yuri-workspace",
+          "slug": "yuri-workspace",
+          "icon": "users",
+          "name": "Workspace",
+          "tagline": "Drive execution",
+          "positioning": "Collaborate in a shared context — transparent and traceable throughout.",
+          "cta": { "label": "Learn more", "href": "/products/yuri-workspace" }
+        },
+        {
+          "id": "products.yuri-dash",
+          "slug": "yuri-dash",
+          "icon": "database",
+          "name": "Dash",
+          "tagline": "Keep what you learn",
+          "positioning": "Turn decisions and experience into assets the organization keeps — and builds on.",
+          "cta": { "label": "Learn more", "href": "/products/yuri-dash" }
+        }
+      ]
+    },
+    "trust": {
+      "id": "trust",
+      "figmaFrame": "Section/Trust",
+      "anchor": "trust",
+      "heading": {
+        "id": "trust.heading",
+        "plain": "Why enterprises trust Yuri"
+      },
+      "intro": {
+        "id": "trust.intro",
+        "plain": "Certainty comes from deliberate design and strict governance."
+      },
+      "pillars": [
+        {
+          "id": "trust.pillar.1",
+          "icon": "lock",
+          "title": "Says only what it should",
+          "body": "Traceable outputs — what's cited, what's used, and permission boundaries, clear at a glance."
+        },
+        {
+          "id": "trust.pillar.2",
+          "icon": "shield",
+          "title": "Acts only within bounds",
+          "body": "Auditable actions — permissions, workflows, and rollbacks logged to prevent overreach."
+        },
+        {
+          "id": "trust.pillar.3",
+          "icon": "layers",
+          "title": "Stays consistent over time",
+          "body": "Reproducible results — quality thresholds so upgrades don't reset what you've built."
+        }
+      ]
+    },
+    "solutions": {
+      "id": "solutions",
+      "figmaFrame": "Section/Solutions",
+      "anchor": "solutions",
+      "heading": {
+        "id": "solutions.heading",
+        "figmaLayerPath": "Section/Solutions/Heading",
+        "plain": "Built for the roles that matter most"
+      },
+      "roles": [
+        {
+          "id": "solutions.ceo",
+          "figmaLayerPath": "Section/Solutions/Role-CEO",
+          "role": "CEO",
+          "headline": "From oversight to direction",
+          "products": ["Yuri-Eye", "Yuri-X"],
+          "beforeLabel": "Before",
+          "before": [
+            "Gathering information through meetings",
+            "Deciding from experience alone",
+            "Driving execution through layers of handoffs"
+          ],
+          "afterLabel": "Now",
+          "after": [
+            "Critical information surfaces on its own",
+            "Decisions backed by context you can trust",
+            "The organization stays aligned automatically"
+          ],
+          "cta": { "label": "CEO solution", "href": "/solutions/ceo" },
+          "page": {
+            "hero": {
+              "subtitle": "From running the org to setting direction",
+              "description": "Yuri-Eye surfaces what matters before the window closes. Yuri-X turns company context and past decisions into calls your team can run with — and keeps that judgment as an organizational asset."
+            },
+            "flow": {
+              "title": "The leadership loop",
+              "subtitle": "See → Decide → Align → Retain",
+              "steps": [
+                {
+                  "label": "See",
+                  "product": "Yuri-Eye",
+                  "body": "Sense signals across the org, filter noise, push what matters — without waiting for reports or meetings."
+                },
+                {
+                  "label": "Decide",
+                  "product": "Yuri-X",
+                  "body": "Company context and decision history in one place. Scenario planning with output you can trace and reproduce."
+                },
+                {
+                  "label": "Align",
+                  "body": "Decisions reach execution in structured form. Teams share one context and understand the why."
+                },
+                {
+                  "label": "Retain",
+                  "product": "Dash",
+                  "body": "Every judgment feeds a preference dataset. Capability compounds — model upgrades don't reset the system."
+                }
+              ]
+            },
+            "challenges": {
+              "title": "Where CEOs lose leverage",
+              "subtitle": "The problem isn't too little data — it's timing and distortion",
+              "items": [
+                "Signals filtered layer by layer — when problems reach you, the window to act is often closed",
+                "Direction lives in personal experience — hard to replicate or pass on",
+                "Meetings and re-alignment eat the week — little time left to decide",
+                "Intent distorts in transit — execution and decisions drift apart"
+              ]
+            },
+            "support": {
+              "title": "How Yuri helps",
+              "subtitle": "From early signal to structured decision",
+              "items": [
+                "A unified sensing layer — business data and front-line feedback, pushed by priority",
+                "Scenario planning grounded in company context and past preferences — traceable, reproducible",
+                "Information and judgment move upstream — less time in passive meetings",
+                "Structured handoffs to execution — one shared context across the org"
+              ]
+            }
+          }
+        },
+        {
+          "id": "solutions.builder",
+          "figmaLayerPath": "Section/Solutions/Role-Builder",
+          "role": "Builder",
+          "headline": "From delivery bandwidth to problem definition",
+          "products": ["Workspace", "Dash"],
+          "beforeLabel": "Before",
+          "before": [
+            "Relying on individual research",
+            "Product and delivery working in silos",
+            "Collaboration cost growing with every hire"
+          ],
+          "afterLabel": "Now",
+          "after": [
+            "Automated research and analysis",
+            "Skills orchestrated in one place",
+            "Agent collaboration that scales"
+          ],
+          "cta": { "label": "Builder solution", "href": "/solutions/builder" },
+          "page": {
+            "hero": {
+              "subtitle": "Product, delivery, and digital leads",
+              "description": "Shift from research, docs, and alignment overhead to problem definition and Skill orchestration. Workspace drives delivery with Agents; Dash holds knowledge, Skills, and quality — so capability accumulates, not scatters."
+            },
+            "flow": {
+              "title": "From research to assets",
+              "subtitle": "Define → Orchestrate → Retain",
+              "steps": [
+                {
+                  "label": "Define",
+                  "product": "Workspace",
+                  "body": "Automated research and analysis. Problem boundaries and option space, structured — so you focus on what's worth building."
+                },
+                {
+                  "label": "Orchestrate",
+                  "product": "Dash",
+                  "body": "Skills in one chain, connected to ERP, DingTalk, and your stack — product, workflows, and Agents iterate together."
+                },
+                {
+                  "label": "Retain",
+                  "product": "Dash",
+                  "body": "Knowledge, evaluation sets, and Skills become org assets — docs, SOPs, and logic that stay when the project ends."
+                }
+              ]
+            },
+            "challenges": {
+              "title": "Where Builders lose bandwidth",
+              "subtitle": "Not too few tools — too much repeat work",
+              "items": [
+                "Research, docs, and alignment fill the week — problem definition gets squeezed",
+                "Product, delivery, and ops on different tools — Skills and knowledge don't carry over",
+                "Every new collaborator adds linear alignment cost",
+                "Logic locked in prompts and personal notes — gone when the project ends"
+              ]
+            },
+            "support": {
+              "title": "How Yuri helps",
+              "subtitle": "Workspace for delivery, Dash for orchestration and assets",
+              "items": [
+                "Automated research with structured problem definitions — bandwidth back for definition work",
+                "Unified Skill orchestration across ERP, DingTalk, and your systems — one chain for product and delivery",
+                "Agents co-drive execution in Workspace — alignment cost eases as teams scale",
+                "Dash retains knowledge, evaluation sets, and Skills — capability accumulates across projects"
+              ]
+            }
+          }
+        },
+        {
+          "id": "solutions.execution",
+          "figmaLayerPath": "Section/Solutions/Role-Execution",
+          "role": "Execution teams",
+          "headline": "From taking tasks to working with Agents",
+          "products": ["Workspace"],
+          "beforeLabel": "Before",
+          "before": [
+            "Tasks arrive with direction passed verbally",
+            "Different tools, repeated alignment",
+            "Execution opaque, outcomes hard to trace"
+          ],
+          "afterLabel": "Now",
+          "after": [
+            "Structured work in a shared context",
+            "Tasks completed with Agents, reviewed at key points",
+            "Full transparency, less repeated alignment"
+          ],
+          "cta": { "label": "Execution teams", "href": "/solutions/execution" },
+          "page": {
+            "hero": {
+              "subtitle": "Employees, business teams, front-line execution",
+              "description": "Workspace carries leadership decisions to the floor in structured form — receive work in one context, co-drive with Agents, review at key checkpoints, traceable end to end."
+            },
+            "flow": {
+              "title": "From intake to delivery",
+              "subtitle": "Receive → Collaborate → Deliver",
+              "steps": [
+                {
+                  "label": "Receive",
+                  "product": "Workspace",
+                  "body": "Structured tasks with goals, background, and rationale — no guessing, no waiting for verbal context."
+                },
+                {
+                  "label": "Collaborate",
+                  "product": "Workspace",
+                  "body": "Work with Agents in one place — routine work to Agents, people on review and judgment."
+                },
+                {
+                  "label": "Deliver",
+                  "product": "Workspace",
+                  "body": "Full execution trail. Progress and outputs traceable — less re-alignment, outcomes clear."
+                }
+              ]
+            },
+            "challenges": {
+              "title": "Where execution gets stuck",
+              "subtitle": "Not lack of effort — context lost in transit",
+              "items": [
+                "Tasks arrive without context — teams guess what leadership wants before they start",
+                "Information scattered across tools — alignment eats working hours",
+                "Progress hard to trace — when something breaks, hard to rewind",
+                "No review at key checkpoints — quality and permissions hard to enforce"
+              ]
+            },
+            "support": {
+              "title": "How Yuri helps",
+              "subtitle": "One workspace for intake, collaboration, and traceability",
+              "items": [
+                "Structured tasks with full context, goals, and rationale — no guessing",
+                "Employees and Agents in one interface — less tool-switching and sync overhead",
+                "Full execution trail — progress, outputs, and changes auditable",
+                "Human review at key checkpoints — permissions and process boundaries clear"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "differentiation": {
+      "id": "differentiation",
+      "figmaFrame": "Section/Differentiation",
+      "anchor": "differentiation",
+      "heading": {
+        "id": "differentiation.heading",
+        "figmaLayerPath": "Section/Differentiation/Heading",
+        "plain": "Why Yuri is not an Agent platform"
+      },
+      "summary": {
+        "id": "differentiation.summary",
+        "figmaLayerPath": "Section/Differentiation/Summary",
+        "plain": "Most AI tools help individuals work faster. Yuri helps leadership spot issues earlier and keep decisions consistent across the org — two fundamentally different products.",
+        "segments": [
+          { "text": "Most AI tools help individuals work faster. Yuri helps leadership ", "emphasis": false },
+          { "text": "spot issues earlier and keep decisions consistent across the org", "emphasis": true },
+          { "text": " — two fundamentally different products.", "emphasis": false }
+        ]
+      },
+      "table": {
+        "columns": [
+          { "key": "dimension", "label": "Dimension" },
+          { "key": "others", "label": "Typical Agent / department efficiency tools" },
+          { "key": "yuri", "label": "Yuri" }
+        ],
+        "rows": [
+          {
+            "dimension": "What drives it",
+            "others": "Individual productivity, task automation",
+            "yuri": "Leadership discovery + organizational alignment",
+            "yuriEmphasis": true
+          },
+          {
+            "dimension": "Core capability",
+            "others": "Help people write docs and run workflows",
+            "yuri": "Help the org spot problems and make better decisions",
+            "yuriEmphasis": true
+          },
+          {
+            "dimension": "Model upgrades",
+            "others": "Tools break; reconfiguration required",
+            "yuri": "Decision capability compounds — stronger with use",
+            "yuriEmphasis": true
+          },
+          {
+            "dimension": "Asset retention",
+            "others": "Personal prompts leave when people do",
+            "yuri": "Organizational decision capability, permanently retained",
+            "yuriEmphasis": true
+          },
+          {
+            "dimension": "Product boundary",
+            "others": "Employee efficiency tool",
+            "yuri": "Leadership organizational system",
+            "yuriEmphasis": true
+          },
+          {
+            "dimension": "Context",
+            "others": "Scattered across tools and individuals",
+            "yuri": "Enterprise knowledge and decisions owned by the organization",
+            "yuriEmphasis": true
+          }
+        ]
+      }
+    },
+    "cooperation": {
+      "id": "cooperation",
+      "figmaFrame": "Section/Cooperation",
+      "anchor": "cooperation",
+      "heading": {
+        "id": "cooperation.heading",
+        "figmaLayerPath": "Section/Cooperation/Heading",
+        "plain": "How we partner"
+      },
+      "intro": {
+        "id": "cooperation.intro",
+        "figmaLayerPath": "Section/Cooperation/Intro",
+        "plain": "Start with an assessment, prove value in a seed scenario, then expand step by step. A strong fit when business moves fast and leadership needs to stay aligned and decide with context.",
+        "segments": [
+          { "text": "Start with an assessment, prove value in a seed scenario, then expand step by step. A strong fit when ", "emphasis": false },
+          { "text": "business moves fast and leadership needs to stay aligned and decide with context", "emphasis": true },
+          { "text": ".", "emphasis": false }
+        ]
+      },
+      "phases": [
+        {
+          "id": "cooperation.s1",
+          "figmaLayerPath": "Section/Cooperation/Phase-S1",
+          "phase": "S1",
+          "title": "Organizational assessment",
+          "duration": "Weeks 1–4",
+          "highlight": "Validate: Can management intent reliably translate into organizational language?",
+          "deliverables": [
+            "Yuri-X live — leadership can express intent anytime",
+            "Map core organizational entities and information boundaries",
+            "Complete the first full \"intent → organizational language\" translation"
+          ],
+          "commercialValue": [
+            "Organizational AI readiness assessment and SOP consulting",
+            "Token usage billed at cost; product free"
+          ],
+          "cta": { "label": "Start with an assessment", "href": "https://dev-yurimaster.tasow.com" }
+        },
+        {
+          "id": "cooperation.s2",
+          "figmaLayerPath": "Section/Cooperation/Phase-S2",
+          "phase": "S2",
+          "title": "Seed scenario deployment",
+          "duration": "Weeks 5–8",
+          "highlight": "Validate: Can one core management action form a complete closed loop?",
+          "deliverables": [
+            "Deep deployment of one core management scenario",
+            "Full closed loop from discovery to alignment",
+            "Prove value with quantified results"
+          ],
+          "commercialValue": [
+            "Annual account beta pricing for Phase 1 customers",
+            "Free quota in exchange for real preference data"
+          ]
+        },
+        {
+          "id": "cooperation.s3",
+          "figmaLayerPath": "Section/Cooperation/Phase-S3",
+          "phase": "S3",
+          "title": "Compute & Skill ecosystem",
+          "duration": "Weeks 9–12",
+          "page": "technology",
+          "deliverables": [
+            "MCP gateway calling external ERP / DingTalk APIs",
+            "Offline Benchmark scoring platform closed loop",
+            "Skill marketplace with standardized plugins, one-click enable"
+          ],
+          "commercialValue": [
+            "SaaS free + compute margin",
+            "Vertical Skill purchases (B2B application capability distribution)"
+          ]
+        },
+        {
+          "id": "cooperation.s4",
+          "figmaLayerPath": "Section/Cooperation/Phase-S4",
+          "phase": "S4+",
+          "title": "Automated delivery & dedicated models",
+          "duration": "Week 13 and beyond",
+          "page": "technology",
+          "deliverables": [
+            "Automated knowledge injection and evaluation framework",
+            "Private fine-tuning on tens of thousands of decision preference records (premium)"
+          ],
+          "moat": "Automated delivery, knowledge injection, and evaluation capability — without it, even the strongest model doesn't matter."
+        }
+      ]
+    },
+    "footerCta": {
+      "id": "footer-cta",
+      "figmaFrame": "Section/Footer-CTA",
+      "anchor": "contact",
+      "title": {
+        "id": "footerCta.title",
+        "lines": ["Start with an organizational assessment"],
+        "plain": "Start with an organizational assessment"
+      },
+      "subtitle": {
+        "id": "footerCta.subtitle",
+        "plain": "See how many problems Yuri can surface early — and how much faster, sharper, and steadier your decisions become."
+      },
+      "note": "Align on the problem first, then enter delivery.",
+      "cta": {
+        "id": "footerCta.cta",
+        "label": "Book a demo",
+        "href": "https://dev-yurimaster.tasow.com",
+        "variant": "primary",
+        "figmaLayerPath": "Section/Footer-CTA/CTA-Primary"
+      }
+    },
+    "footer": {
+      "id": "footer",
+      "figmaFrame": "Section/Footer",
+      "contact": {
+        "email": "hello@yuri.ai",
+        "location": "Beijing · China",
+        "linkedin": "https://linkedin.com/company/yuri"
+      },
+      "columns": [
+        {
+          "title": "Products",
+          "links": [
+            { "label": "Yuri-X", "href": "/products/yuri-x" },
+            { "label": "Yuri-Eye", "href": "/products/yuri-eye" },
+            { "label": "Yuri Workspace", "href": "/products/yuri-workspace" },
+            { "label": "Dash", "href": "/products/yuri-dash" }
+          ]
+        },
+        {
+          "title": "Solutions",
+          "links": [
+            { "label": "CEO solution", "href": "/solutions/ceo" },
+            { "label": "Builder solution", "href": "/solutions/builder" },
+            { "label": "Execution Teams solution", "href": "/solutions/execution" }
+          ]
+        },
+        {
+          "title": "Company",
+          "links": [
+            { "label": "About", "href": "/about" },
+            { "label": "Engagement model", "href": "/cooperation" },
+            { "label": "Contact", "href": "/#contact" }
+          ]
+        }
+      ],
+      "copyright": "© 2026 Yuri. All rights reserved."
+    }
+  },
+  "pages": {
+    "technology": {
+      "id": "technology",
+      "path": "/technology",
+      "hero": {
+        "title": "Technology",
+        "subtitle": "Deterministic by design, built on your organization's knowledge",
+        "description": "Yuri's technical foundation rests on three principles: controllable output, knowledge owned by the enterprise, and models you can upgrade without starting over. Not a feature stack — a system where leadership judgment compounds, stays auditable, and gets passed on."
+      },
+      "sections": [
+        {
+          "id": "technology.deterministic",
+          "title": "Deterministic architecture",
+          "items": [
+            "Evaluation sets (quality gates): systematically assess AI output to support model selection and retirement",
+            "State machine backbone that prevents hallucination and overreach",
+            "Offline Benchmark scoring platform"
+          ]
+        },
+        {
+          "id": "technology.cognition",
+          "title": "Enterprise knowledge, built in",
+          "items": [
+            "Definitional knowledge → schema (people, events, money, customer relationships)",
+            "Procedural knowledge → schema (hard-coded business flows)",
+            "Experiential knowledge → context (sensors / front-line input)"
+          ]
+        },
+        {
+          "id": "technology.platform",
+          "title": "Platform & governance",
+          "items": [
+            "Skill orchestration and MCP gateway: connect to ERP, DingTalk, and other external systems",
+            "Model-upgrade friendly: decision preferences accumulate; switching models doesn't reset the system",
+            "Data stays with the enterprise: context and cognitive ownership remain within the organization"
+          ]
+        }
+      ]
+    },
+    "about": {
+      "path": "/about",
+      "hero": {
+        "title": "About Yuri",
+        "subtitle": "How leadership stays ahead",
+        "description": "Yuri is built for leadership teams — to see issues earlier, decide with context, drive execution, and retain what you learn."
+      },
+      "sections": [
+        {
+          "title": "What we're building",
+          "items": [
+            "Not another AI assistant — built for how leadership teams see, decide, and align",
+            "A closed loop: see, decide, align, and retain what you learn",
+            "A strong fit when business moves fast and leadership needs to see problems earlier and decide with context"
+          ]
+        },
+        {
+          "title": "Getting started",
+          "items": [
+            "Start with an organizational assessment — validate that management intent translates into organizational language",
+            "Deploy a seed scenario and prove value with measurable results",
+            "Expand Skills and automated delivery step by step"
+          ]
+        }
+      ]
+    },
+    "products": {
+      "yuri-eye": {
+        "slug": "yuri-eye",
+        "phase": "See",
+        "icon": "eye",
+        "name": "Yuri-Eye",
+        "tagline": "See the problem",
+        "hero": {
+          "title": "Yuri-Eye",
+          "subtitle": "Continuous sensing, proactive delivery of critical information",
+          "description": "Yuri-Eye continuously senses signals inside and outside the organization — surfacing risks and opportunities before the window closes. No waiting for reports. No relying on meetings."
+        },
+        "sections": [
+          {
+            "title": "Core capabilities",
+            "items": [
+              "Continuously sense business data, front-line feedback, and external signals",
+              "Identify anomalies, deviations, and potential risks — pushed proactively by priority",
+              "Filter noise so leadership sees what truly matters",
+              "Connect with Yuri-X to go from seeing what's wrong to deciding what to do"
+            ]
+          },
+          {
+            "title": "Use cases",
+            "items": [
+              "Business shifts fast — leadership can't track front-line changes in real time",
+              "Information filtered through layers — problems surface only after the fact",
+              "Data sources scattered — no unified sensing layer",
+              "Need to move from reactive response to proactive discovery"
+            ]
+          }
+        ]
+      },
+      "yuri-x": {
+        "slug": "yuri-x",
+        "phase": "Decide",
+        "icon": "star",
+        "name": "Yuri-X",
+        "tagline": "Decide with context",
+        "hero": {
+          "title": "Yuri-X",
+          "subtitle": "Reason together, land decisions the org can run with",
+          "description": "Yuri-X brings company knowledge and past decisions into the room — so leadership can turn fuzzy direction into calls that are clear, shared, and executable."
+        },
+        "sections": [
+          {
+            "title": "Core capabilities",
+            "items": [
+              "Inject enterprise schema and historical decision context",
+              "Human-AI collaboration for divergent thinking, cognitive simulation, and agent-based reasoning",
+              "Traceable output — what was cited and which knowledge was used, clear at a glance",
+              "Decision preferences accumulate — the system understands your organization better over time"
+            ]
+          },
+          {
+            "title": "Use cases",
+            "items": [
+              "Direction is vague — you need structured reasoning before anyone can commit",
+              "Critical calls still live in a few people's heads — hard to replicate or pass on",
+              "Generic AI lacks company context — output isn't stable enough",
+              "Leadership needs to express intent anytime and get structured feedback back"
+            ]
+          }
+        ]
+      },
+      "yuri-workspace": {
+        "slug": "yuri-workspace",
+        "phase": "Execute",
+        "icon": "users",
+        "name": "Workspace",
+        "tagline": "Drive execution",
+        "hero": {
+          "title": "Workspace",
+          "subtitle": "Transparent and traceable throughout",
+          "description": "Workspace drives execution in a unified context — management intent is structured and passed to the execution layer, completed in collaboration with Agents, transparent and traceable throughout."
+        },
+        "sections": [
+          {
+            "title": "Core capabilities",
+            "items": [
+              "Receive structured work tasks in a unified context",
+              "Collaborate with Agents to advance work, with human review at key points",
+              "Full execution trail — less repeated alignment",
+              "Critical actions auditable — permissions and workflows under control"
+            ]
+          },
+          {
+            "title": "Use cases",
+            "items": [
+              "Management intent distorted in handoffs — execution disconnected from decisions",
+              "Cross-team collaboration costs grow linearly — alignment consumes too much time",
+              "Need execution transparency, not just outcomes",
+              "Execution teams moving from task intake to Agent collaboration"
+            ]
+          }
+        ]
+      },
+      "yuri-dash": {
+        "slug": "yuri-dash",
+        "phase": "Retain",
+        "icon": "database",
+        "name": "Dash",
+        "tagline": "Retain assets",
+        "hero": {
+          "title": "Dash",
+          "subtitle": "Decisions and experience that sharpen the org over time",
+          "description": "Dash turns every round of reasoning, judgment, and correction into organizational assets — decision preference datasets accumulate over time, and model upgrades don't reset this system."
+        },
+        "sections": [
+          {
+            "title": "Core capabilities",
+            "items": [
+              "Structure and retain decisions and experience as organizational digital assets",
+              "Evaluation framework records every judgment and correction",
+              "Context ownership and enterprise cognitive ownership stay within the organization",
+              "Support model selection, upgrades, and private fine-tuning"
+            ]
+          },
+          {
+            "title": "Use cases",
+            "items": [
+              "Business logic locked in a few people's heads — knowledge leaves when people do",
+              "AI tried many times, but judgment doesn't stick",
+              "Need evaluable, accumulable, inheritable AI organizational assets",
+              "Want organizational capability to survive model upgrades"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "wording": {
+    "preferred": [
+      "See",
+      "Decide",
+      "Align",
+      "Retain",
+      "management intent",
+      "organizational language",
+      "decision retention",
+      "proactive surfacing",
+      "reliable deployment",
+      "Workspace"
+    ],
+    "avoid": [
+      "knowledge processing",
+      "collect, parse, inject, orchestrate",
+      "Boss's will",
+      "attention optimization component",
+      "Prompt devaluation",
+      "task orchestration",
+      "intelligent",
+      "powerful"
+    ]
+  }
+}
