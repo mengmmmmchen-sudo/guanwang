@@ -1,0 +1,13 @@
+# 静态托管 out/ 目录时的 Nginx 参考配置
+# 解决 /en/ 语言切换、二级页刷新 404 等问题
+
+server {
+  listen 80;
+  server_name example.com;
+  root /var/www/guanwang/out;
+  index index.html;
+
+  location / {
+    try_files $uri $uri/ $uri/index.html $uri.html =404;
+  }
+}
